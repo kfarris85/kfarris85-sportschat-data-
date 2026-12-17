@@ -1,0 +1,1 @@
+{"name":"sportschat-data","private":true,"type":"module","scripts":{"test":"node --test","collect":"node collect.mjs"}}
