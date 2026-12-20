@@ -1,1 +1,17 @@
-import {mkdir,writeFile,rename} from 'node:fs/promises';import {leagues,fetchLeague} from './provider.mjs';const keys=Object.keys(leagues);const results=await Promise.allSettled(keys.map(fetchLeague));const feeds=results.map((r,i)=>r.status==='fulfilled'?{...r.value,ok:true}:{league:keys[i],ok:false,error:String(r.reason),events:[]});const snapshot={schemaVersion:1,generatedAt:new Date().toISOString(),feeds};await mkdir('snapshots',{recursive:true});await writeFile('snapshots/latest.tmp',JSON.stringify(snapshot,null,2));await rename('snapshots/latest.tmp','snapshots/latest.json');if(!feeds.some(f=>f.ok))process.exitCode=1;
+import {mkdir,writeFile,rename,readFile} from 'node:fs/promises';
+import {leagues,fetchLeague} from './provider.mjs';
+import {buildSnapshot} from './snapshot.mjs';
+
+const keys=Object.keys(leagues);
+const previous=await readFile('snapshots/latest.json','utf8').then(JSON.parse).catch(error=>{
+  if(error.code!=='ENOENT') throw error;
+});
+const results=await Promise.allSettled(keys.map(fetchLeague));
+for(const [i,r] of results.entries()){
+  if(r.status==='rejected') console.warn('::warning::'+keys[i]+' collection failed');
+  else console.log(keys[i],r.value.events.length,r.value.observedAt);
+}
+const snapshot=buildSnapshot(results,keys,previous);
+await mkdir('snapshots',{recursive:true});
+await writeFile('snapshots/latest.tmp',JSON.stringify(snapshot,null,2));
+await rename('snapshots/latest.tmp','snapshots/latest.json');
