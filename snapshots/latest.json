@@ -1,270 +1,28 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T00:40:59.862Z",
+  "generatedAt": "2026-12-21T07:09:00.672Z",
   "feeds": [
     {
       "league": "NFL",
-      "observedAt": "2026-12-21T00:40:59.750Z",
+      "observedAt": "2026-12-21T07:09:00.580Z",
       "events": [
         {
-          "id": "401873133",
+          "id": "401873139",
           "league": "NFL",
-          "start": "2026-12-20T18:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "9",
-              "name": "Green Bay Packers",
-              "home": true,
-              "score": 28
-            },
-            {
-              "id": "15",
-              "name": "Miami Dolphins",
-              "home": false,
-              "score": 7
-            }
-          ]
-        },
-        {
-          "id": "401873131",
-          "league": "NFL",
-          "start": "2026-12-20T18:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "10",
-              "name": "Tennessee Titans",
-              "home": true,
-              "score": 20
-            },
-            {
-              "id": "11",
-              "name": "Indianapolis Colts",
-              "home": false,
-              "score": 14
-            }
-          ]
-        },
-        {
-          "id": "401873130",
-          "league": "NFL",
-          "start": "2026-12-20T18:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "19",
-              "name": "New York Giants",
-              "home": true,
-              "score": 21
-            },
-            {
-              "id": "5",
-              "name": "Cleveland Browns",
-              "home": false,
-              "score": 13
-            }
-          ]
-        },
-        {
-          "id": "401873128",
-          "league": "NFL",
-          "start": "2026-12-20T18:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "23",
-              "name": "Pittsburgh Steelers",
-              "home": true,
-              "score": 13
-            },
-            {
-              "id": "33",
-              "name": "Baltimore Ravens",
-              "home": false,
-              "score": 13
-            }
-          ]
-        },
-        {
-          "id": "401873134",
-          "league": "NFL",
-          "start": "2026-12-20T18:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "27",
-              "name": "Tampa Bay Buccaneers",
-              "home": true,
-              "score": 20
-            },
-            {
-              "id": "18",
-              "name": "New Orleans Saints",
-              "home": false,
-              "score": 32
-            }
-          ]
-        },
-        {
-          "id": "401873127",
-          "league": "NFL",
-          "start": "2026-12-20T18:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "28",
-              "name": "Washington Commanders",
-              "home": true,
-              "score": 21
-            },
-            {
-              "id": "1",
-              "name": "Atlanta Falcons",
-              "home": false,
-              "score": 22
-            }
-          ]
-        },
-        {
-          "id": "401873129",
-          "league": "NFL",
-          "start": "2026-12-20T18:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "29",
-              "name": "Carolina Panthers",
-              "home": true,
-              "score": 45
-            },
-            {
-              "id": "4",
-              "name": "Cincinnati Bengals",
-              "home": false,
-              "score": 20
-            }
-          ]
-        },
-        {
-          "id": "401873132",
-          "league": "NFL",
-          "start": "2026-12-20T18:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "34",
-              "name": "Houston Texans",
-              "home": true,
-              "score": 10
-            },
-            {
-              "id": "30",
-              "name": "Jacksonville Jaguars",
-              "home": false,
-              "score": 16
-            }
-          ]
-        },
-        {
-          "id": "401873135",
-          "league": "NFL",
-          "start": "2026-12-20T21:05Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "22",
-              "name": "Arizona Cardinals",
-              "home": true,
-              "score": 14
-            },
-            {
-              "id": "20",
-              "name": "New York Jets",
-              "home": false,
-              "score": 35
-            }
-          ]
-        },
-        {
-          "id": "401873137",
-          "league": "NFL",
-          "start": "2026-12-20T21:25Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "13",
-              "name": "Las Vegas Raiders",
-              "home": true,
-              "score": 30
-            },
-            {
-              "id": "7",
-              "name": "Denver Broncos",
-              "home": false,
-              "score": 31
-            }
-          ]
-        },
-        {
-          "id": "401873136",
-          "league": "NFL",
-          "start": "2026-12-20T21:25Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "14",
-              "name": "Los Angeles Rams",
-              "home": true,
-              "score": 30
-            },
-            {
-              "id": "6",
-              "name": "Dallas Cowboys",
-              "home": false,
-              "score": 23
-            }
-          ]
-        },
-        {
-          "id": "401873138",
-          "league": "NFL",
-          "start": "2026-12-21T01:20Z",
+          "start": "2026-12-22T01:15Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.750Z",
+          "observedAt": "2026-12-21T07:09:00.580Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "16",
-              "name": "Minnesota Vikings",
+              "id": "12",
+              "name": "Kansas City Chiefs",
               "home": true,
               "score": 0
             },
             {
-              "id": "8",
-              "name": "Detroit Lions",
+              "id": "17",
+              "name": "New England Patriots",
               "home": false,
               "score": 0
             }
@@ -275,7 +33,7 @@
           "league": "NFL",
           "start": "2026-12-18T01:15Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
+          "observedAt": "2026-12-21T07:09:00.580Z",
           "source": "ESPN",
           "teams": [
             {
@@ -297,7 +55,7 @@
           "league": "NFL",
           "start": "2026-12-19T22:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
+          "observedAt": "2026-12-21T07:09:00.580Z",
           "source": "ESPN",
           "teams": [
             {
@@ -319,7 +77,7 @@
           "league": "NFL",
           "start": "2026-12-20T01:20Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.750Z",
+          "observedAt": "2026-12-21T07:09:00.580Z",
           "source": "ESPN",
           "teams": [
             {
@@ -337,24 +95,266 @@
           ]
         },
         {
-          "id": "401873139",
+          "id": "401873133",
           "league": "NFL",
-          "start": "2026-12-22T01:15Z",
-          "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.750Z",
+          "start": "2026-12-20T18:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "12",
-              "name": "Kansas City Chiefs",
+              "id": "9",
+              "name": "Green Bay Packers",
               "home": true,
-              "score": 0
+              "score": 28
             },
             {
-              "id": "17",
-              "name": "New England Patriots",
+              "id": "15",
+              "name": "Miami Dolphins",
               "home": false,
-              "score": 0
+              "score": 7
+            }
+          ]
+        },
+        {
+          "id": "401873131",
+          "league": "NFL",
+          "start": "2026-12-20T18:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "10",
+              "name": "Tennessee Titans",
+              "home": true,
+              "score": 20
+            },
+            {
+              "id": "11",
+              "name": "Indianapolis Colts",
+              "home": false,
+              "score": 14
+            }
+          ]
+        },
+        {
+          "id": "401873130",
+          "league": "NFL",
+          "start": "2026-12-20T18:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "19",
+              "name": "New York Giants",
+              "home": true,
+              "score": 21
+            },
+            {
+              "id": "5",
+              "name": "Cleveland Browns",
+              "home": false,
+              "score": 13
+            }
+          ]
+        },
+        {
+          "id": "401873128",
+          "league": "NFL",
+          "start": "2026-12-20T18:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "23",
+              "name": "Pittsburgh Steelers",
+              "home": true,
+              "score": 13
+            },
+            {
+              "id": "33",
+              "name": "Baltimore Ravens",
+              "home": false,
+              "score": 13
+            }
+          ]
+        },
+        {
+          "id": "401873134",
+          "league": "NFL",
+          "start": "2026-12-20T18:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "27",
+              "name": "Tampa Bay Buccaneers",
+              "home": true,
+              "score": 20
+            },
+            {
+              "id": "18",
+              "name": "New Orleans Saints",
+              "home": false,
+              "score": 32
+            }
+          ]
+        },
+        {
+          "id": "401873127",
+          "league": "NFL",
+          "start": "2026-12-20T18:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "28",
+              "name": "Washington Commanders",
+              "home": true,
+              "score": 21
+            },
+            {
+              "id": "1",
+              "name": "Atlanta Falcons",
+              "home": false,
+              "score": 22
+            }
+          ]
+        },
+        {
+          "id": "401873129",
+          "league": "NFL",
+          "start": "2026-12-20T18:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "29",
+              "name": "Carolina Panthers",
+              "home": true,
+              "score": 45
+            },
+            {
+              "id": "4",
+              "name": "Cincinnati Bengals",
+              "home": false,
+              "score": 20
+            }
+          ]
+        },
+        {
+          "id": "401873132",
+          "league": "NFL",
+          "start": "2026-12-20T18:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "34",
+              "name": "Houston Texans",
+              "home": true,
+              "score": 10
+            },
+            {
+              "id": "30",
+              "name": "Jacksonville Jaguars",
+              "home": false,
+              "score": 16
+            }
+          ]
+        },
+        {
+          "id": "401873135",
+          "league": "NFL",
+          "start": "2026-12-20T21:05Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "22",
+              "name": "Arizona Cardinals",
+              "home": true,
+              "score": 14
+            },
+            {
+              "id": "20",
+              "name": "New York Jets",
+              "home": false,
+              "score": 35
+            }
+          ]
+        },
+        {
+          "id": "401873137",
+          "league": "NFL",
+          "start": "2026-12-20T21:25Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "13",
+              "name": "Las Vegas Raiders",
+              "home": true,
+              "score": 30
+            },
+            {
+              "id": "7",
+              "name": "Denver Broncos",
+              "home": false,
+              "score": 31
+            }
+          ]
+        },
+        {
+          "id": "401873136",
+          "league": "NFL",
+          "start": "2026-12-20T21:25Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "14",
+              "name": "Los Angeles Rams",
+              "home": true,
+              "score": 30
+            },
+            {
+              "id": "6",
+              "name": "Dallas Cowboys",
+              "home": false,
+              "score": 23
+            }
+          ]
+        },
+        {
+          "id": "401873138",
+          "league": "NFL",
+          "start": "2026-12-21T01:20Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.580Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "16",
+              "name": "Minnesota Vikings",
+              "home": true,
+              "score": 24
+            },
+            {
+              "id": "8",
+              "name": "Detroit Lions",
+              "home": false,
+              "score": 27
             }
           ]
         }
@@ -363,212 +363,14 @@
     },
     {
       "league": "NCAAF",
-      "observedAt": "2026-12-21T00:40:59.848Z",
+      "observedAt": "2026-12-21T07:09:00.634Z",
       "events": [
-        {
-          "id": "401874403",
-          "league": "NCAAF",
-          "start": "2026-12-15T22:30Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.848Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "202",
-              "name": "Tulsa Golden Hurricane",
-              "home": true,
-              "score": 29
-            },
-            {
-              "id": "338",
-              "name": "Kennesaw State Owls",
-              "home": false,
-              "score": 23
-            }
-          ]
-        },
-        {
-          "id": "401874404",
-          "league": "NCAAF",
-          "start": "2026-12-16T02:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.848Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "249",
-              "name": "North Texas Mean Green",
-              "home": true,
-              "score": 44
-            },
-            {
-              "id": "2084",
-              "name": "Buffalo Bulls",
-              "home": false,
-              "score": 35
-            }
-          ]
-        },
-        {
-          "id": "401932016",
-          "league": "NCAAF",
-          "start": "2026-12-17T00:30Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.848Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "278",
-              "name": "Fresno State Bulldogs",
-              "home": true,
-              "score": 38
-            },
-            {
-              "id": "6",
-              "name": "South Alabama Jaguars",
-              "home": false,
-              "score": 7
-            }
-          ]
-        },
-        {
-          "id": "401874295",
-          "league": "NCAAF",
-          "start": "2026-12-19T01:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.848Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "252",
-              "name": "BYU Cougars",
-              "home": true,
-              "score": 31
-            },
-            {
-              "id": "84",
-              "name": "Indiana Hoosiers",
-              "home": false,
-              "score": 21
-            }
-          ]
-        },
-        {
-          "id": "401874406",
-          "league": "NCAAF",
-          "start": "2026-12-18T19:30Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.848Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "333",
-              "name": "Alabama Crimson Tide",
-              "home": true,
-              "score": 37
-            },
-            {
-              "id": "2132",
-              "name": "Cincinnati Bearcats",
-              "home": false,
-              "score": 27
-            }
-          ]
-        },
-        {
-          "id": "401874405",
-          "league": "NCAAF",
-          "start": "2026-12-18T16:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.848Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "2226",
-              "name": "Florida Atlantic Owls",
-              "home": true,
-              "score": 17
-            },
-            {
-              "id": "41",
-              "name": "UConn Huskies",
-              "home": false,
-              "score": 42
-            }
-          ]
-        },
-        {
-          "id": "401874297",
-          "league": "NCAAF",
-          "start": "2026-12-19T20:30Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.848Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "251",
-              "name": "Texas Longhorns",
-              "home": true,
-              "score": 44
-            },
-            {
-              "id": "68",
-              "name": "Boise State Broncos",
-              "home": false,
-              "score": 18
-            }
-          ]
-        },
-        {
-          "id": "401874296",
-          "league": "NCAAF",
-          "start": "2026-12-19T17:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.848Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "2633",
-              "name": "Tennessee Volunteers",
-              "home": true,
-              "score": 24
-            },
-            {
-              "id": "2294",
-              "name": "Iowa Hawkeyes",
-              "home": false,
-              "score": 25
-            }
-          ]
-        },
-        {
-          "id": "401874298",
-          "league": "NCAAF",
-          "start": "2026-12-20T00:30Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.848Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "2390",
-              "name": "Miami Hurricanes",
-              "home": true,
-              "score": 35
-            },
-            {
-              "id": "2641",
-              "name": "Texas Tech Red Raiders",
-              "home": false,
-              "score": 33
-            }
-          ]
-        },
         {
           "id": "401874407",
           "league": "NCAAF",
           "start": "2026-12-21T16:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -590,7 +392,7 @@
           "league": "NCAAF",
           "start": "2026-12-21T19:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -608,11 +410,209 @@
           ]
         },
         {
+          "id": "401874403",
+          "league": "NCAAF",
+          "start": "2026-12-15T22:30Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.634Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "202",
+              "name": "Tulsa Golden Hurricane",
+              "home": true,
+              "score": 29
+            },
+            {
+              "id": "338",
+              "name": "Kennesaw State Owls",
+              "home": false,
+              "score": 23
+            }
+          ]
+        },
+        {
+          "id": "401874404",
+          "league": "NCAAF",
+          "start": "2026-12-16T02:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.634Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "249",
+              "name": "North Texas Mean Green",
+              "home": true,
+              "score": 44
+            },
+            {
+              "id": "2084",
+              "name": "Buffalo Bulls",
+              "home": false,
+              "score": 35
+            }
+          ]
+        },
+        {
+          "id": "401932016",
+          "league": "NCAAF",
+          "start": "2026-12-17T00:30Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.634Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "278",
+              "name": "Fresno State Bulldogs",
+              "home": true,
+              "score": 38
+            },
+            {
+              "id": "6",
+              "name": "South Alabama Jaguars",
+              "home": false,
+              "score": 7
+            }
+          ]
+        },
+        {
+          "id": "401874295",
+          "league": "NCAAF",
+          "start": "2026-12-19T01:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.634Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "252",
+              "name": "BYU Cougars",
+              "home": true,
+              "score": 31
+            },
+            {
+              "id": "84",
+              "name": "Indiana Hoosiers",
+              "home": false,
+              "score": 21
+            }
+          ]
+        },
+        {
+          "id": "401874406",
+          "league": "NCAAF",
+          "start": "2026-12-18T19:30Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.634Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "333",
+              "name": "Alabama Crimson Tide",
+              "home": true,
+              "score": 37
+            },
+            {
+              "id": "2132",
+              "name": "Cincinnati Bearcats",
+              "home": false,
+              "score": 27
+            }
+          ]
+        },
+        {
+          "id": "401874405",
+          "league": "NCAAF",
+          "start": "2026-12-18T16:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.634Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "2226",
+              "name": "Florida Atlantic Owls",
+              "home": true,
+              "score": 17
+            },
+            {
+              "id": "41",
+              "name": "UConn Huskies",
+              "home": false,
+              "score": 42
+            }
+          ]
+        },
+        {
+          "id": "401874297",
+          "league": "NCAAF",
+          "start": "2026-12-19T20:30Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.634Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "251",
+              "name": "Texas Longhorns",
+              "home": true,
+              "score": 44
+            },
+            {
+              "id": "68",
+              "name": "Boise State Broncos",
+              "home": false,
+              "score": 18
+            }
+          ]
+        },
+        {
+          "id": "401874296",
+          "league": "NCAAF",
+          "start": "2026-12-19T17:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.634Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "2633",
+              "name": "Tennessee Volunteers",
+              "home": true,
+              "score": 24
+            },
+            {
+              "id": "2294",
+              "name": "Iowa Hawkeyes",
+              "home": false,
+              "score": 25
+            }
+          ]
+        },
+        {
+          "id": "401874298",
+          "league": "NCAAF",
+          "start": "2026-12-20T00:30Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.634Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "2390",
+              "name": "Miami Hurricanes",
+              "home": true,
+              "score": 35
+            },
+            {
+              "id": "2641",
+              "name": "Texas Tech Red Raiders",
+              "home": false,
+              "score": 33
+            }
+          ]
+        },
+        {
           "id": "401874409",
           "league": "NCAAF",
           "start": "2026-12-22T18:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -634,7 +634,7 @@
           "league": "NCAAF",
           "start": "2026-12-22T22:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -656,7 +656,7 @@
           "league": "NCAAF",
           "start": "2026-12-23T01:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -678,7 +678,7 @@
           "league": "NCAAF",
           "start": "2026-12-23T19:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -700,7 +700,7 @@
           "league": "NCAAF",
           "start": "2026-12-23T22:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -722,7 +722,7 @@
           "league": "NCAAF",
           "start": "2026-12-24T00:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -744,7 +744,7 @@
           "league": "NCAAF",
           "start": "2026-12-24T02:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -766,7 +766,7 @@
           "league": "NCAAF",
           "start": "2026-12-24T19:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -788,7 +788,7 @@
           "league": "NCAAF",
           "start": "2026-12-25T00:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -810,7 +810,7 @@
           "league": "NCAAF",
           "start": "2026-12-26T17:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -832,7 +832,7 @@
           "league": "NCAAF",
           "start": "2026-12-26T19:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -854,7 +854,7 @@
           "league": "NCAAF",
           "start": "2026-12-26T20:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -876,7 +876,7 @@
           "league": "NCAAF",
           "start": "2026-12-26T22:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -898,7 +898,7 @@
           "league": "NCAAF",
           "start": "2026-12-27T00:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -920,7 +920,7 @@
           "league": "NCAAF",
           "start": "2026-12-28T19:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -942,7 +942,7 @@
           "league": "NCAAF",
           "start": "2026-12-28T22:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -964,7 +964,7 @@
           "league": "NCAAF",
           "start": "2026-12-29T19:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -986,7 +986,7 @@
           "league": "NCAAF",
           "start": "2026-12-29T22:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1008,7 +1008,7 @@
           "league": "NCAAF",
           "start": "2026-12-30T02:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1030,7 +1030,7 @@
           "league": "NCAAF",
           "start": "2026-12-30T16:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1052,7 +1052,7 @@
           "league": "NCAAF",
           "start": "2026-12-30T20:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1074,7 +1074,7 @@
           "league": "NCAAF",
           "start": "2026-12-31T00:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1096,7 +1096,7 @@
           "league": "NCAAF",
           "start": "2026-12-31T17:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1118,7 +1118,7 @@
           "league": "NCAAF",
           "start": "2026-12-31T19:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1140,7 +1140,7 @@
           "league": "NCAAF",
           "start": "2026-12-31T20:45Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1162,7 +1162,7 @@
           "league": "NCAAF",
           "start": "2027-01-01T00:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1184,7 +1184,7 @@
           "league": "NCAAF",
           "start": "2027-01-01T17:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1206,7 +1206,7 @@
           "league": "NCAAF",
           "start": "2027-01-01T21:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1228,7 +1228,7 @@
           "league": "NCAAF",
           "start": "2027-01-02T01:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1250,7 +1250,7 @@
           "league": "NCAAF",
           "start": "2027-01-02T17:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1272,7 +1272,7 @@
           "league": "NCAAF",
           "start": "2027-01-02T20:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1294,7 +1294,7 @@
           "league": "NCAAF",
           "start": "2027-01-02T21:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1316,7 +1316,7 @@
           "league": "NCAAF",
           "start": "2027-01-03T00:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1338,7 +1338,7 @@
           "league": "NCAAF",
           "start": "2027-01-15T00:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1360,7 +1360,7 @@
           "league": "NCAAF",
           "start": "2027-01-16T00:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1382,7 +1382,7 @@
           "league": "NCAAF",
           "start": "2027-01-26T00:30Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.848Z",
+          "observedAt": "2026-12-21T07:09:00.634Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1404,14 +1404,14 @@
     },
     {
       "league": "NBA",
-      "observedAt": "2026-12-21T00:40:59.718Z",
+      "observedAt": "2026-12-21T07:09:00.586Z",
       "events": [
         {
           "id": "401910149",
           "league": "NBA",
           "start": "2026-12-20T20:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.718Z",
+          "observedAt": "2026-12-21T07:09:00.586Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1433,7 +1433,7 @@
           "league": "NBA",
           "start": "2026-12-20T20:30Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.718Z",
+          "observedAt": "2026-12-21T07:09:00.586Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1455,7 +1455,7 @@
           "league": "NBA",
           "start": "2026-12-20T21:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.718Z",
+          "observedAt": "2026-12-21T07:09:00.586Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1476,21 +1476,21 @@
           "id": "401910152",
           "league": "NBA",
           "start": "2026-12-20T23:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.718Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.586Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "5",
               "name": "Cleveland Cavaliers",
               "home": true,
-              "score": 74
+              "score": 119
             },
             {
               "id": "26",
               "name": "Utah Jazz",
               "home": false,
-              "score": 84
+              "score": 115
             }
           ]
         },
@@ -1498,21 +1498,21 @@
           "id": "401910153",
           "league": "NBA",
           "start": "2026-12-20T23:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.718Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.586Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "14",
               "name": "Miami Heat",
               "home": true,
-              "score": 84
+              "score": 119
             },
             {
               "id": "23",
               "name": "Sacramento Kings",
               "home": false,
-              "score": 75
+              "score": 107
             }
           ]
         },
@@ -1520,21 +1520,21 @@
           "id": "401910154",
           "league": "NBA",
           "start": "2026-12-21T00:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.718Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.586Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "1",
               "name": "Atlanta Hawks",
               "home": true,
-              "score": 31
+              "score": 110
             },
             {
               "id": "25",
               "name": "Oklahoma City Thunder",
               "home": false,
-              "score": 31
+              "score": 120
             }
           ]
         },
@@ -1542,21 +1542,21 @@
           "id": "401910155",
           "league": "NBA",
           "start": "2026-12-21T00:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.718Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.586Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "3",
               "name": "New Orleans Pelicans",
               "home": true,
-              "score": 28
+              "score": 96
             },
             {
               "id": "24",
               "name": "San Antonio Spurs",
               "home": false,
-              "score": 28
+              "score": 109
             }
           ]
         },
@@ -1564,21 +1564,21 @@
           "id": "401910156",
           "league": "NBA",
           "start": "2026-12-21T01:00Z",
-          "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.718Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.586Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "2",
               "name": "Boston Celtics",
               "home": true,
-              "score": 0
+              "score": 118
             },
             {
               "id": "8",
               "name": "Detroit Pistons",
               "home": false,
-              "score": 0
+              "score": 115
             }
           ]
         },
@@ -1586,21 +1586,21 @@
           "id": "401910157",
           "league": "NBA",
           "start": "2026-12-21T01:00Z",
-          "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.718Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.586Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "15",
               "name": "Milwaukee Bucks",
               "home": true,
-              "score": 0
+              "score": 101
             },
             {
               "id": "9",
               "name": "Golden State Warriors",
               "home": false,
-              "score": 0
+              "score": 116
             }
           ]
         },
@@ -1608,21 +1608,21 @@
           "id": "401910158",
           "league": "NBA",
           "start": "2026-12-21T03:00Z",
-          "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.718Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.586Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "12",
               "name": "LA Clippers",
               "home": true,
-              "score": 0
+              "score": 124
             },
             {
               "id": "11",
               "name": "Indiana Pacers",
               "home": false,
-              "score": 0
+              "score": 132
             }
           ]
         }
@@ -1631,115 +1631,27 @@
     },
     {
       "league": "NCAAB",
-      "observedAt": "2026-12-21T00:40:59.713Z",
+      "observedAt": "2026-12-21T07:09:00.603Z",
       "events": [
         {
           "id": "401913533",
           "league": "NCAAB",
           "start": "2026-12-21T00:30Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "142",
               "name": "Missouri Tigers",
               "home": true,
-              "score": 5
+              "score": 91
             },
             {
               "id": "356",
               "name": "Illinois Fighting Illini",
               "home": false,
-              "score": 7
-            }
-          ]
-        },
-        {
-          "id": "401925884",
-          "league": "NCAAB",
-          "start": "2026-12-20T23:00Z",
-          "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "147",
-              "name": "Montana State Bobcats",
-              "home": true,
-              "score": 82
-            },
-            {
-              "id": "155",
-              "name": "North Dakota Fighting Hawks",
-              "home": false,
-              "score": 55
-            }
-          ]
-        },
-        {
-          "id": "401923266",
-          "league": "NCAAB",
-          "start": "2026-12-20T23:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.713Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "36",
-              "name": "Colorado State Rams",
-              "home": true,
-              "score": 75
-            },
-            {
-              "id": "2226",
-              "name": "Florida Atlantic Owls",
-              "home": false,
-              "score": 61
-            }
-          ]
-        },
-        {
-          "id": "401929397",
-          "league": "NCAAB",
-          "start": "2026-12-21T00:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.713Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "2437",
-              "name": "Omaha Mavericks",
-              "home": true,
-              "score": 20
-            },
-            {
-              "id": "2309",
-              "name": "Kent State Golden Flashes",
-              "home": false,
-              "score": 26
-            }
-          ]
-        },
-        {
-          "id": "401917582",
-          "league": "NCAAB",
-          "start": "2026-12-21T00:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.713Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "9",
-              "name": "Arizona State Sun Devils",
-              "home": true,
-              "score": 26
-            },
-            {
-              "id": "301",
-              "name": "San Diego Toreros",
-              "home": false,
-              "score": 28
+              "score": 103
             }
           ]
         },
@@ -1748,7 +1660,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T18:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1770,7 +1682,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T20:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1792,7 +1704,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T21:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1814,7 +1726,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T21:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1836,7 +1748,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T17:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1858,7 +1770,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T17:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1880,7 +1792,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T17:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1902,7 +1814,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T17:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1924,7 +1836,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T18:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1946,7 +1858,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T18:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1968,7 +1880,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T18:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -1990,7 +1902,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T18:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2012,7 +1924,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T19:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2034,7 +1946,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T19:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2056,7 +1968,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T19:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2078,7 +1990,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T19:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2100,7 +2012,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T19:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2122,7 +2034,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T19:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2144,7 +2056,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T19:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2166,7 +2078,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T19:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2188,7 +2100,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T19:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2210,7 +2122,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T20:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2232,7 +2144,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T20:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2254,7 +2166,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T20:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2276,7 +2188,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T21:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2298,7 +2210,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T21:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2320,7 +2232,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T21:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2342,7 +2254,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T21:30Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2364,7 +2276,7 @@
           "league": "NCAAB",
           "start": "2026-12-20T22:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2382,46 +2294,134 @@
           ]
         },
         {
+          "id": "401925884",
+          "league": "NCAAB",
+          "start": "2026-12-20T23:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.603Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "147",
+              "name": "Montana State Bobcats",
+              "home": true,
+              "score": 82
+            },
+            {
+              "id": "155",
+              "name": "North Dakota Fighting Hawks",
+              "home": false,
+              "score": 55
+            }
+          ]
+        },
+        {
+          "id": "401923266",
+          "league": "NCAAB",
+          "start": "2026-12-20T23:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.603Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "36",
+              "name": "Colorado State Rams",
+              "home": true,
+              "score": 96
+            },
+            {
+              "id": "2226",
+              "name": "Florida Atlantic Owls",
+              "home": false,
+              "score": 74
+            }
+          ]
+        },
+        {
+          "id": "401929397",
+          "league": "NCAAB",
+          "start": "2026-12-21T00:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.603Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "2437",
+              "name": "Omaha Mavericks",
+              "home": true,
+              "score": 56
+            },
+            {
+              "id": "2309",
+              "name": "Kent State Golden Flashes",
+              "home": false,
+              "score": 63
+            }
+          ]
+        },
+        {
+          "id": "401917582",
+          "league": "NCAAB",
+          "start": "2026-12-21T00:00Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.603Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "9",
+              "name": "Arizona State Sun Devils",
+              "home": true,
+              "score": 78
+            },
+            {
+              "id": "301",
+              "name": "San Diego Toreros",
+              "home": false,
+              "score": 59
+            }
+          ]
+        },
+        {
           "id": "401911236",
           "league": "NCAAB",
           "start": "2026-12-21T01:30Z",
-          "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "2350",
               "name": "Loyola Chicago Ramblers",
               "home": true,
-              "score": 0
+              "score": 86
             },
             {
               "id": "2440",
               "name": "Nevada Wolf Pack",
               "home": false,
-              "score": 0
+              "score": 89
             }
           ]
         },
         {
           "id": "401930158",
           "league": "NCAAB",
-          "start": "2026-12-21T02:00Z",
-          "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "start": "2026-12-21T02:30Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "2638",
               "name": "UTEP Miners",
               "home": true,
-              "score": 0
+              "score": 80
             },
             {
               "id": "47",
               "name": "Howard Bison",
               "home": false,
-              "score": 0
+              "score": 67
             }
           ]
         },
@@ -2429,21 +2429,21 @@
           "id": "401929008",
           "league": "NCAAB",
           "start": "2026-12-21T03:00Z",
-          "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.713Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.603Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "62",
               "name": "Hawai'i Rainbow Warriors",
               "home": true,
-              "score": 0
+              "score": 70
             },
             {
               "id": "300",
               "name": "UC Irvine Anteaters",
               "home": false,
-              "score": 0
+              "score": 72
             }
           ]
         }
@@ -2452,14 +2452,14 @@
     },
     {
       "league": "MLB",
-      "observedAt": "2026-12-21T00:40:59.710Z",
+      "observedAt": "2026-12-21T07:09:00.665Z",
       "events": [
         {
           "id": "401917876",
           "league": "MLB",
           "start": "2027-02-19T05:00Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2481,7 +2481,7 @@
           "league": "MLB",
           "start": "2027-02-19T18:05Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2503,7 +2503,7 @@
           "league": "MLB",
           "start": "2027-02-19T18:05Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2525,7 +2525,7 @@
           "league": "MLB",
           "start": "2027-02-19T18:05Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2547,7 +2547,7 @@
           "league": "MLB",
           "start": "2027-02-19T18:07Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2569,7 +2569,7 @@
           "league": "MLB",
           "start": "2027-02-19T18:10Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2591,7 +2591,7 @@
           "league": "MLB",
           "start": "2027-02-19T18:10Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2613,7 +2613,7 @@
           "league": "MLB",
           "start": "2027-02-19T19:35Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2635,7 +2635,7 @@
           "league": "MLB",
           "start": "2027-02-19T20:05Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2657,7 +2657,7 @@
           "league": "MLB",
           "start": "2027-02-19T20:05Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2679,7 +2679,7 @@
           "league": "MLB",
           "start": "2027-02-19T20:05Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2701,7 +2701,7 @@
           "league": "MLB",
           "start": "2027-02-19T20:10Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2723,7 +2723,7 @@
           "league": "MLB",
           "start": "2027-02-19T20:10Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2745,7 +2745,7 @@
           "league": "MLB",
           "start": "2027-02-19T20:10Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2767,7 +2767,7 @@
           "league": "MLB",
           "start": "2027-02-19T23:05Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2789,7 +2789,7 @@
           "league": "MLB",
           "start": "2027-02-19T23:05Z",
           "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.710Z",
+          "observedAt": "2026-12-21T07:09:00.665Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2811,14 +2811,14 @@
     },
     {
       "league": "NHL",
-      "observedAt": "2026-12-21T00:40:59.715Z",
+      "observedAt": "2026-12-21T07:09:00.632Z",
       "events": [
         {
           "id": "401891811",
           "league": "NHL",
           "start": "2026-12-20T13:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.715Z",
+          "observedAt": "2026-12-21T07:09:00.632Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2840,7 +2840,7 @@
           "league": "NHL",
           "start": "2026-12-20T18:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.715Z",
+          "observedAt": "2026-12-21T07:09:00.632Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2861,8 +2861,8 @@
           "id": "401892971",
           "league": "NHL",
           "start": "2026-12-20T22:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.715Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.632Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2884,7 +2884,7 @@
           "league": "NHL",
           "start": "2026-12-20T22:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.715Z",
+          "observedAt": "2026-12-21T07:09:00.632Z",
           "source": "ESPN",
           "teams": [
             {
@@ -2905,21 +2905,21 @@
           "id": "401892972",
           "league": "NHL",
           "start": "2026-12-20T23:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.715Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.632Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "2",
               "name": "Buffalo Sabres",
               "home": true,
-              "score": 2
+              "score": 5
             },
             {
               "id": "8",
               "name": "Los Angeles Kings",
               "home": false,
-              "score": 1
+              "score": 2
             }
           ]
         },
@@ -2927,21 +2927,21 @@
           "id": "401892974",
           "league": "NHL",
           "start": "2026-12-21T00:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.715Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.632Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "11",
               "name": "New Jersey Devils",
               "home": true,
-              "score": 1
+              "score": 2
             },
             {
               "id": "27",
               "name": "Nashville Predators",
               "home": false,
-              "score": 0
+              "score": 3
             }
           ]
         },
@@ -2949,21 +2949,21 @@
           "id": "401892975",
           "league": "NHL",
           "start": "2026-12-21T00:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.715Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.632Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "12",
               "name": "New York Islanders",
               "home": true,
-              "score": 0
+              "score": 4
             },
             {
               "id": "13",
               "name": "New York Rangers",
               "home": false,
-              "score": 1
+              "score": 3
             }
           ]
         },
@@ -2971,21 +2971,21 @@
           "id": "401892976",
           "league": "NHL",
           "start": "2026-12-21T00:00Z",
-          "status": "in",
-          "observedAt": "2026-12-21T00:40:59.715Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.632Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "6",
               "name": "Edmonton Oilers",
               "home": true,
-              "score": 0
+              "score": 3
             },
             {
               "id": "25",
               "name": "Anaheim Ducks",
               "home": false,
-              "score": 0
+              "score": 2
             }
           ]
         },
@@ -2993,21 +2993,21 @@
           "id": "401892977",
           "league": "NHL",
           "start": "2026-12-21T01:00Z",
-          "status": "pre",
-          "observedAt": "2026-12-21T00:40:59.715Z",
+          "status": "post",
+          "observedAt": "2026-12-21T07:09:00.632Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "17",
               "name": "Colorado Avalanche",
               "home": true,
-              "score": 0
+              "score": 5
             },
             {
               "id": "124292",
               "name": "Seattle Kraken",
               "home": false,
-              "score": 0
+              "score": 4
             }
           ]
         }
@@ -3016,14 +3016,14 @@
     },
     {
       "league": "EPL",
-      "observedAt": "2026-12-21T00:40:59.770Z",
+      "observedAt": "2026-12-21T07:09:00.626Z",
       "events": [
         {
           "id": "401878739",
           "league": "EPL",
           "start": "2026-12-20T14:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.770Z",
+          "observedAt": "2026-12-21T07:09:00.626Z",
           "source": "ESPN",
           "teams": [
             {
@@ -3045,7 +3045,7 @@
           "league": "EPL",
           "start": "2026-12-20T14:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.770Z",
+          "observedAt": "2026-12-21T07:09:00.626Z",
           "source": "ESPN",
           "teams": [
             {
@@ -3067,7 +3067,7 @@
           "league": "EPL",
           "start": "2026-12-20T14:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.770Z",
+          "observedAt": "2026-12-21T07:09:00.626Z",
           "source": "ESPN",
           "teams": [
             {
@@ -3089,7 +3089,7 @@
           "league": "EPL",
           "start": "2026-12-20T16:30Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.770Z",
+          "observedAt": "2026-12-21T07:09:00.626Z",
           "source": "ESPN",
           "teams": [
             {
@@ -3111,14 +3111,14 @@
     },
     {
       "league": "MLS",
-      "observedAt": "2026-12-21T00:40:59.724Z",
+      "observedAt": "2026-12-21T07:09:00.635Z",
       "events": [
         {
           "id": "401938809",
           "league": "MLS",
           "start": "2026-12-19T02:00Z",
           "status": "post",
-          "observedAt": "2026-12-21T00:40:59.724Z",
+          "observedAt": "2026-12-21T07:09:00.635Z",
           "source": "ESPN",
           "teams": [
             {
