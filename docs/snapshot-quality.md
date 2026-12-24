@@ -1,0 +1,2 @@
+# Snapshot quality gate — 2026-12-16
+Existing main CI passed; latest snapshot still returned 404. This branch adds a structural gate and fixtures. It is not deployed. Next: execute branch CI, wire validation into collection with per-feed quarantine, verify scheduled run and source redistribution permissions. NFL research source checked: https://github.com/nflverse/nflverse-data/releases/tag/schedules (Lee Sharpe/nflverse attribution; verify dataset-specific terms before redistribution).
