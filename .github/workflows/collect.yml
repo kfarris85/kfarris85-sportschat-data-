@@ -2,7 +2,7 @@ name: Collect scores
 on:
   workflow_dispatch:
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '7,17,27,37,47,57 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -17,10 +17,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm test
-      - run: npm run collect
-      - run: node --input-type=module -e "import fs from 'node:fs'; const s=JSON.parse(fs.readFileSync('snapshots/latest.json')); if (!Array.isArray(s.feeds) || !s.feeds.some(f=>f.ok)) throw new Error('No successful score feeds; retaining last published snapshot');"
-      - run: |
+      - id: freshness
+        run: |
+          node --input-type=module -e "import {due} from './freshness.mjs'; import fs from 'node:fs'; console.log('due='+due(JSON.parse(fs.readFileSync('snapshots/latest.json'))))" >> "$GITHUB_OUTPUT"
+      - if: github.event_name == 'workflow_dispatch' || steps.freshness.outputs.due == 'true'
+        run: npm test
+      - if: github.event_name == 'workflow_dispatch' || steps.freshness.outputs.due == 'true'
+        run: npm run collect
+      - if: github.event_name == 'workflow_dispatch' || steps.freshness.outputs.due == 'true'
+        run: node --input-type=module -e "import fs from 'node:fs'; const s=JSON.parse(fs.readFileSync('snapshots/latest.json')); if (!Array.isArray(s.feeds) || !s.feeds.some(f=>f.ok)) throw new Error('No successful score feeds; retaining last published snapshot');"
+      - if: github.event_name == 'workflow_dispatch' || steps.freshness.outputs.due == 'true'
+        run: |
           git config user.name "sportschat-data[bot]"
           git config user.email "sportschat-data[bot]@users.noreply.github.com"
           git add snapshots/latest.json

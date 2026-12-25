@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {due,responseTime} from './freshness.mjs';
+const epoch=new Date(0).toISOString();
+test('watchdog handles boundary and retained feeds',()=>{
+ const s={generatedAt:epoch,feeds:[{ok:true,observedAt:epoch}]};
+ assert.equal(due(s,1199999),false);
+ assert.equal(due(s,1200000),true);
+ s.feeds[0].retained=true;
+ assert.equal(due(s,0),true);
+ assert.equal(due({},0),true);
+});
+test('HTTP response provenance is optional and stale responses fail',()=>{
+ const h=new Headers({date:new Date(0).toUTCString()});
+ assert.equal(responseTime(h,10000),epoch);
+ assert.throws(()=>responseTime(h,1800001));
+ assert.equal(responseTime(new Headers()),null);
+});
