@@ -1,6 +1,25 @@
 import {responseTime} from './freshness.mjs';
 export const leagues={NFL:'football/nfl',NCAAF:'football/college-football',NBA:'basketball/nba',NCAAB:'basketball/mens-college-basketball',MLB:'baseball/mlb',NHL:'hockey/nhl',EPL:'soccer/eng.1',MLS:'soccer/usa.1'};
-export function normalize(payload,league,observedAt){if(!Array.isArray(payload.events))throw Error('Missing events');return payload.events.map(e=>{const c=e.competitions?.[0];if(!e.id||!c||!Array.isArray(c.competitors)||c.competitors.length!==2)throw Error('Invalid event');return {id:String(e.id),league,start:e.date,status:e.status?.type?.state??'unknown',observedAt,source:'ESPN',teams:c.competitors.map(t=>({id:String(t.team.id),name:t.team.displayName,home:t.homeAway==='home',score:t.score==null||t.score===''?null:Number(t.score)}))}})}
+export function normalize(payload,league,observedAt){
+  if(!Array.isArray(payload?.events))throw Error('Missing events');
+  const seen=new Set();
+  return payload.events.map(e=>{
+    const c=e?.competitions?.[0];
+    const id=String(e?.id??'');
+    if(!id||seen.has(id)||!Array.isArray(c?.competitors)||c.competitors.length!==2)
+      throw Error('Invalid or duplicate event');
+    seen.add(id);
+    const type=e.status?.type??c.status?.type??{};
+    const statusName=typeof type.name==='string'?type.name:'';
+    const statusDetail=typeof type.shortDetail==='string'?type.shortDetail:'';
+    // Older clients render unknown instead of falsely claiming a final result.
+    const interrupted=/POSTPON|CANCEL|SUSPEND|DELAY|ABANDON|INTERRUPT|\bPPD\b/i.test(statusName+' '+statusDetail);
+    const status=interrupted?'unknown':type.state??'unknown';
+    return {id,league,start:e.date,status,statusName,statusDetail,observedAt,source:'ESPN',
+      teams:c.competitors.map(t=>({id:String(t.team.id),name:t.team.displayName,
+        home:t.homeAway==='home',score:t.score==null||t.score===''?null:Number(t.score)}))};
+  });
+}
 
 import {easternDay} from './calendar.mjs';
 
