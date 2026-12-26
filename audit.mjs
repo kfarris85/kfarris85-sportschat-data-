@@ -1,3 +1,4 @@
+import {leagues as expected} from './provider.mjs';
 import {execFileSync} from 'node:child_process';
 import {measure} from './cadence.mjs';
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:10000000});
@@ -12,7 +13,7 @@ if(!records.length)throw Error('No snapshot history');
 const now=Date.now();
 const publication=measure(records.map(r=>r.published),now);
 const assembly=measure(records.map(r=>r.generated),now);
-const leagues=Object.fromEntries(records[0].feeds.map(({league})=>{
+const leagues=Object.fromEntries(Object.keys(expected).map(league=>{
   const observations=records.flatMap(r=>{
     const feed=r.feeds.find(f=>f.league===league&&f.ok&&!f.retained);
     return feed?[Date.parse(feed.observedAt)]:[];
