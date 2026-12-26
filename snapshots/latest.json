@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T23:27:35.860Z",
+  "generatedAt": "2026-12-26T23:52:27.227Z",
   "feeds": [
     {
       "league": "NFL",
       "day": "2026-12-26",
-      "observedAt": "2026-12-26T23:27:35.846Z",
-      "responseAt": "2026-12-26T23:27:35.000Z",
+      "observedAt": "2026-12-26T23:52:27.175Z",
+      "responseAt": "2026-12-26T23:52:27.000Z",
       "events": [
         {
           "id": "401873145",
@@ -14,8 +14,8 @@
           "start": "2026-12-26T21:30Z",
           "status": "in",
           "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "9:52 - 3rd",
-          "observedAt": "2026-12-26T23:27:35.846Z",
+          "statusDetail": "1:35 - 3rd",
+          "observedAt": "2026-12-26T23:52:27.175Z",
           "source": "ESPN",
           "teams": [
             {
@@ -28,7 +28,7 @@
               "id": "4",
               "name": "Cincinnati Bengals",
               "home": false,
-              "score": 27
+              "score": 34
             }
           ]
         },
@@ -39,7 +39,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 8:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.846Z",
+          "observedAt": "2026-12-26T23:52:27.175Z",
           "source": "ESPN",
           "teams": [
             {
@@ -62,24 +62,24 @@
     {
       "league": "NCAAF",
       "day": "2026-12-26",
-      "observedAt": "2026-12-26T23:27:35.852Z",
-      "responseAt": "2026-12-26T23:27:35.000Z",
+      "observedAt": "2026-12-26T23:52:27.178Z",
+      "responseAt": "2026-12-26T23:52:27.000Z",
       "events": [
         {
           "id": "401874419",
           "league": "NCAAF",
           "start": "2026-12-26T20:30Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "4:32 - 4th",
-          "observedAt": "2026-12-26T23:27:35.852Z",
+          "status": "post",
+          "statusName": "STATUS_FINAL",
+          "statusDetail": "Final",
+          "observedAt": "2026-12-26T23:52:27.178Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "153",
               "name": "North Carolina Tar Heels",
               "home": true,
-              "score": 7
+              "score": 14
             },
             {
               "id": "356",
@@ -95,15 +95,15 @@
           "start": "2026-12-26T22:30Z",
           "status": "in",
           "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "11:10 - 2nd",
-          "observedAt": "2026-12-26T23:27:35.852Z",
+          "statusDetail": "2:06 - 2nd",
+          "observedAt": "2026-12-26T23:52:27.178Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "2117",
               "name": "Central Michigan Chippewas",
               "home": true,
-              "score": 10
+              "score": 17
             },
             {
               "id": "276",
@@ -120,7 +120,7 @@
           "status": "post",
           "statusName": "STATUS_FINAL",
           "statusDetail": "Final",
-          "observedAt": "2026-12-26T23:27:35.852Z",
+          "observedAt": "2026-12-26T23:52:27.178Z",
           "source": "ESPN",
           "teams": [
             {
@@ -144,7 +144,7 @@
           "status": "post",
           "statusName": "STATUS_FINAL",
           "statusDetail": "Final",
-          "observedAt": "2026-12-26T23:27:35.852Z",
+          "observedAt": "2026-12-26T23:52:27.178Z",
           "source": "ESPN",
           "teams": [
             {
@@ -168,7 +168,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 7:30 PM EST",
-          "observedAt": "2026-12-26T23:27:35.852Z",
+          "observedAt": "2026-12-26T23:52:27.178Z",
           "source": "ESPN",
           "teams": [
             {
@@ -191,8 +191,8 @@
     {
       "league": "NBA",
       "day": "2026-12-26",
-      "observedAt": "2026-12-26T23:27:35.859Z",
-      "responseAt": "2026-12-26T23:27:35.000Z",
+      "observedAt": "2026-12-26T23:52:27.182Z",
+      "responseAt": "2026-12-26T23:52:27.000Z",
       "events": [
         {
           "id": "401910187",
@@ -201,7 +201,7 @@
           "status": "post",
           "statusName": "STATUS_FINAL",
           "statusDetail": "Final",
-          "observedAt": "2026-12-26T23:27:35.859Z",
+          "observedAt": "2026-12-26T23:52:27.182Z",
           "source": "ESPN",
           "teams": [
             {
@@ -225,7 +225,7 @@
           "status": "post",
           "statusName": "STATUS_FINAL",
           "statusDetail": "Final",
-          "observedAt": "2026-12-26T23:27:35.859Z",
+          "observedAt": "2026-12-26T23:52:27.182Z",
           "source": "ESPN",
           "teams": [
             {
@@ -248,21 +248,21 @@
           "start": "2026-12-26T22:00Z",
           "status": "in",
           "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "10:56 - 3rd",
-          "observedAt": "2026-12-26T23:27:35.859Z",
+          "statusDetail": "22.6 - 3rd",
+          "observedAt": "2026-12-26T23:52:27.182Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "26",
               "name": "Utah Jazz",
               "home": true,
-              "score": 49
+              "score": 83
             },
             {
               "id": "11",
               "name": "Indiana Pacers",
               "home": false,
-              "score": 67
+              "score": 97
             }
           ]
         },
@@ -272,21 +272,21 @@
           "start": "2026-12-26T23:00Z",
           "status": "in",
           "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "3:05 - 1st",
-          "observedAt": "2026-12-26T23:27:35.859Z",
+          "statusDetail": "6:10 - 2nd",
+          "observedAt": "2026-12-26T23:52:27.182Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "17",
               "name": "Brooklyn Nets",
               "home": true,
-              "score": 23
+              "score": 38
             },
             {
               "id": "3",
               "name": "New Orleans Pelicans",
               "home": false,
-              "score": 16
+              "score": 38
             }
           ]
         },
@@ -297,7 +297,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 7:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.859Z",
+          "observedAt": "2026-12-26T23:52:27.182Z",
           "source": "ESPN",
           "teams": [
             {
@@ -321,7 +321,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 8:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.859Z",
+          "observedAt": "2026-12-26T23:52:27.182Z",
           "source": "ESPN",
           "teams": [
             {
@@ -345,7 +345,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 8:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.859Z",
+          "observedAt": "2026-12-26T23:52:27.182Z",
           "source": "ESPN",
           "teams": [
             {
@@ -369,7 +369,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 10:30 PM EST",
-          "observedAt": "2026-12-26T23:27:35.859Z",
+          "observedAt": "2026-12-26T23:52:27.182Z",
           "source": "ESPN",
           "teams": [
             {
@@ -392,40 +392,40 @@
     {
       "league": "NCAAB",
       "day": "2026-12-26",
-      "observedAt": "2026-12-26T23:27:35.849Z",
-      "responseAt": "2026-12-26T23:27:35.000Z",
+      "observedAt": "2026-12-26T23:52:27.168Z",
+      "responseAt": "2026-12-26T23:52:27.000Z",
       "events": [],
       "ok": true
     },
     {
       "league": "MLB",
       "day": "2026-12-26",
-      "observedAt": "2026-12-26T23:27:35.852Z",
-      "responseAt": "2026-12-26T23:27:35.000Z",
+      "observedAt": "2026-12-26T23:52:27.172Z",
+      "responseAt": "2026-12-26T23:52:27.000Z",
       "events": [],
       "ok": true
     },
     {
       "league": "NHL",
       "day": "2026-12-26",
-      "observedAt": "2026-12-26T23:27:35.856Z",
-      "responseAt": "2026-12-26T23:27:35.000Z",
+      "observedAt": "2026-12-26T23:52:27.225Z",
+      "responseAt": "2026-12-26T23:52:27.000Z",
       "events": [
         {
           "id": "401892994",
           "league": "NHL",
           "start": "2026-12-26T23:00Z",
           "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "8:47 - 1st",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "statusName": "STATUS_END_PERIOD",
+          "statusDetail": "End of 1st",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "26",
               "name": "Florida Panthers",
               "home": true,
-              "score": 0
+              "score": 1
             },
             {
               "id": "20",
@@ -442,7 +442,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 7:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
@@ -466,7 +466,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 7:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
@@ -490,7 +490,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 7:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
@@ -514,7 +514,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 7:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
@@ -538,7 +538,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 7:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
@@ -562,7 +562,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 7:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
@@ -586,7 +586,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 8:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
@@ -610,7 +610,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 10:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
@@ -634,7 +634,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 10:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
@@ -658,7 +658,7 @@
           "status": "pre",
           "statusName": "STATUS_SCHEDULED",
           "statusDetail": "12/26 - 10:00 PM EST",
-          "observedAt": "2026-12-26T23:27:35.856Z",
+          "observedAt": "2026-12-26T23:52:27.225Z",
           "source": "ESPN",
           "teams": [
             {
@@ -681,8 +681,8 @@
     {
       "league": "EPL",
       "day": "2026-12-26",
-      "observedAt": "2026-12-26T23:27:35.853Z",
-      "responseAt": "2026-12-26T23:27:35.000Z",
+      "observedAt": "2026-12-26T23:52:27.206Z",
+      "responseAt": "2026-12-26T23:52:27.000Z",
       "events": [
         {
           "id": "401878737",
@@ -691,7 +691,7 @@
           "status": "post",
           "statusName": "STATUS_FULL_TIME",
           "statusDetail": "FT",
-          "observedAt": "2026-12-26T23:27:35.853Z",
+          "observedAt": "2026-12-26T23:52:27.206Z",
           "source": "ESPN",
           "teams": [
             {
@@ -715,7 +715,7 @@
           "status": "post",
           "statusName": "STATUS_FULL_TIME",
           "statusDetail": "FT",
-          "observedAt": "2026-12-26T23:27:35.853Z",
+          "observedAt": "2026-12-26T23:52:27.206Z",
           "source": "ESPN",
           "teams": [
             {
@@ -739,7 +739,7 @@
           "status": "post",
           "statusName": "STATUS_FULL_TIME",
           "statusDetail": "FT",
-          "observedAt": "2026-12-26T23:27:35.853Z",
+          "observedAt": "2026-12-26T23:52:27.206Z",
           "source": "ESPN",
           "teams": [
             {
@@ -763,7 +763,7 @@
           "status": "post",
           "statusName": "STATUS_FULL_TIME",
           "statusDetail": "FT",
-          "observedAt": "2026-12-26T23:27:35.853Z",
+          "observedAt": "2026-12-26T23:52:27.206Z",
           "source": "ESPN",
           "teams": [
             {
@@ -787,7 +787,7 @@
           "status": "post",
           "statusName": "STATUS_FULL_TIME",
           "statusDetail": "FT",
-          "observedAt": "2026-12-26T23:27:35.853Z",
+          "observedAt": "2026-12-26T23:52:27.206Z",
           "source": "ESPN",
           "teams": [
             {
@@ -811,7 +811,7 @@
           "status": "post",
           "statusName": "STATUS_FULL_TIME",
           "statusDetail": "FT",
-          "observedAt": "2026-12-26T23:27:35.853Z",
+          "observedAt": "2026-12-26T23:52:27.206Z",
           "source": "ESPN",
           "teams": [
             {
@@ -835,7 +835,7 @@
           "status": "post",
           "statusName": "STATUS_FULL_TIME",
           "statusDetail": "FT",
-          "observedAt": "2026-12-26T23:27:35.853Z",
+          "observedAt": "2026-12-26T23:52:27.206Z",
           "source": "ESPN",
           "teams": [
             {
@@ -858,8 +858,8 @@
     {
       "league": "MLS",
       "day": "2026-12-26",
-      "observedAt": "2026-12-26T23:27:35.848Z",
-      "responseAt": "2026-12-26T23:27:35.000Z",
+      "observedAt": "2026-12-26T23:52:27.170Z",
+      "responseAt": "2026-12-26T23:52:27.000Z",
       "events": [],
       "ok": true
     }
