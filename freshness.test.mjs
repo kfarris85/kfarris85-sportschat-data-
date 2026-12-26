@@ -16,3 +16,9 @@ test('HTTP response provenance is optional and stale responses fail',()=>{
  assert.throws(()=>responseTime(h,1800001));
  assert.equal(responseTime(new Headers()),null);
 });
+test('one fresh league cannot mask a failed or retained league',()=>{
+ const good={ok:true,observedAt:epoch};
+ for(const bad of [{ok:false},{...good,retained:true},{...good,observedAt:'invalid'},null]){
+   assert.equal(due({generatedAt:epoch,feeds:[good,bad]},0),true);
+ }
+});

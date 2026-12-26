@@ -1,5 +1,5 @@
 # SportsChat Data
-Independent data infrastructure. Planned: provider adapters, timestamped normalized events, historical snapshots, freshness checks and provenance. No historical datasets or scheduled ingestion deployed yet.
+Independent data infrastructure. Planned: provider adapters, timestamped normalized events, historical snapshots, freshness checks and provenance. Scheduled ingestion publishes the latest snapshot.
 
 ### Publication health
 The serialized collector checks every ten minutes when GitHub delivers cron, targeting a refresh at 20 minutes to leave ten minutes of headroom. A manual dispatch forces a refresh. GitHub can delay or drop schedule events. Run node watchdog.mjs every five minutes from an independent authenticated gh environment to dispatch the same workflow if overdue. It never writes files to GitHub directly. A sleeping Cloud workspace cannot guarantee delivery.
@@ -7,3 +7,6 @@ The serialized collector checks every ten minutes when GitHub delivers cron, tar
 Compare generatedAt (assembly), observedAt (league retrieval), responseAt (HTTP Date if provided) and retained. None guarantees the last play time. Reject HTTP dates older than 30 minutes. A green workflow can skip collection when fresh.
 
 Run git fetch origin main and then node audit.mjs in a full checkout. The audit fails closed on incomplete 24-hour history or any interval over 30 minutes in commit time, payload generation, or individual successful retrievals. It includes elapsed time since the latest observation. A retained feed does not count as a retrieval. Commit time approximates publication and does not measure CDN propagation. Use the Actions log to distinguish manual dispatch from scheduled delivery.
+
+### Cloud watchdog handoff
+On the same Linux host with the default /tmp directory, run `bash watch.sh` from a clean, validated checkout under the existing gh login. Keep that checkout fixed while running. The supervisor reserves one slot, waits on the original trial lock, then checks immediately and every five minutes. Duplicate launches exit. Check the log for "Checking snapshot" to confirm takeover. A waiting supervisor has not yet taken over. The lock is local to this host. Do not launch a second host. After a restart check locks, the latest log and Actions before relaunching. No external scheduler or credentials are provisioned. The collector retries partial failures on the next delivered check.
