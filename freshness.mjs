@@ -1,3 +1,4 @@
+import {easternDay} from './calendar.mjs';
 // HTTP Date is the response origin time, not the time of the last scoring play.
 export function responseTime(headers, now=Date.now()){
   const stamp=Date.parse(headers.get('date'));
@@ -10,5 +11,5 @@ export function due(snapshot,now=Date.now()){
   const t=Date.parse(snapshot?.generatedAt);
   return !Number.isFinite(t)||t>now+60000||now-t>=20*60000||
     !Array.isArray(snapshot.feeds)||!snapshot.feeds.length||
-    !snapshot.feeds.every(f=>f?.ok&&!f.retained&&Date.parse(f.observedAt)<=now+60000&&now-Date.parse(f.observedAt)<20*60000);
+    !snapshot.feeds.every(f=>f?.ok&&(!f.day||f.day===easternDay(now))&&!f.retained&&Date.parse(f.observedAt)<=now+60000&&now-Date.parse(f.observedAt)<20*60000);
 }

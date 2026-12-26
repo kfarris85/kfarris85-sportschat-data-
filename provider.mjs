@@ -1,4 +1,21 @@
 import {responseTime} from './freshness.mjs';
 export const leagues={NFL:'football/nfl',NCAAF:'football/college-football',NBA:'basketball/nba',NCAAB:'basketball/mens-college-basketball',MLB:'baseball/mlb',NHL:'hockey/nhl',EPL:'soccer/eng.1',MLS:'soccer/usa.1'};
 export function normalize(payload,league,observedAt){if(!Array.isArray(payload.events))throw Error('Missing events');return payload.events.map(e=>{const c=e.competitions?.[0];if(!e.id||!c||!Array.isArray(c.competitors)||c.competitors.length!==2)throw Error('Invalid event');return {id:String(e.id),league,start:e.date,status:e.status?.type?.state??'unknown',observedAt,source:'ESPN',teams:c.competitors.map(t=>({id:String(t.team.id),name:t.team.displayName,home:t.homeAway==='home',score:t.score==null||t.score===''?null:Number(t.score)}))}})}
-export async function fetchLeague(league){const response=await fetch('https://site.api.espn.com/apis/site/v2/sports/'+leagues[league]+'/scoreboard'+(league==='NCAAB'?'?groups=50&limit=400':league==='NCAAF'?'?groups=80&limit=400':''),{signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error('HTTP '+response.status);const payload=await response.json();const observedAt=new Date().toISOString();const responseAt=responseTime(response.headers);return {league,observedAt,responseAt,events:normalize(payload,league,observedAt)}}
+
+import {easternDay} from './calendar.mjs';
+
+export async function fetchLeague(league,day=easternDay(),fetcher=fetch){
+  const path=leagues[league];
+  const group=league==='NCAAB'?50:league==='NCAAF'?80:null;
+  const query='?dates='+day.replaceAll('-','')+(group?'&groups='+group+'&limit=400':'');
+  const url='https://site.api.espn.com/apis/site/v2/sports/'+path+'/scoreboard'+query;
+  const response=await fetcher(url,{signal:AbortSignal.timeout(15000),cache:'no-store'});
+  if(!response.ok)throw Error('HTTP '+response.status);
+  const payload=await response.json();
+  const observedAt=new Date().toISOString();
+  const responseAt=responseTime(response.headers);
+  const games=normalize(payload,league,observedAt);
+  const events=games.filter(g=>easternDay(new Date(g.start))===day);
+  if(games.length&&!events.length)throw Error('No games match requested date');
+  return {league,day,observedAt,responseAt,events};
+}
