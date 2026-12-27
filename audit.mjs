@@ -1,6 +1,6 @@
 import {leagues as expected} from './provider.mjs';
 import {execFileSync} from 'node:child_process';
-import {measure} from './cadence.mjs';
+import {measure,sourceAge} from './cadence.mjs';
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:10000000});
 const path='snapshots/latest.json';
 const records=git('log','origin/main','--first-parent','-n','160','--format=%H %ct','--',path)
@@ -19,7 +19,8 @@ const leagues=Object.fromEntries(Object.keys(expected).map(league=>{
     return feed?[Date.parse(feed.observedAt)]:[];
   });
   const {pass,maxSeconds,covered}=measure(observations,now);
-  return [league,{pass,maxSeconds,covered}];
+  const age=sourceAge(records,league,now);
+  return [league,{pass:pass&&age.pass,maxSeconds,covered,age}];
 }));
 console.log(JSON.stringify({head:records[0].sha,publication,assembly,leagues},null,2));
 if(!publication.pass||!assembly.pass||!Object.values(leagues).every(l=>l.pass))process.exitCode=1;

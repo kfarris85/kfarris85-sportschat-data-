@@ -8,8 +8,9 @@ export function responseTime(headers, now=Date.now()){
 }
 
 export function due(snapshot,now=Date.now()){
+  const recent=stamp=>Date.parse(stamp)<=now+60000&&now-Date.parse(stamp)<20*60000;
   const t=Date.parse(snapshot?.generatedAt);
   return !Number.isFinite(t)||t>now+60000||now-t>=20*60000||
     !Array.isArray(snapshot.feeds)||!snapshot.feeds.length||
-    !snapshot.feeds.every(f=>f?.ok&&(!f.day||f.day===easternDay(now))&&!f.retained&&Date.parse(f.observedAt)<=now+60000&&now-Date.parse(f.observedAt)<20*60000);
+    !snapshot.feeds.every(f=>f?.ok&&(!f.day||f.day===easternDay(now))&&!f.retained&&recent(f.observedAt)&&(f.responseAt==null||recent(f.responseAt)));
 }
