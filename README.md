@@ -17,7 +17,13 @@ All eight requests share one Eastern calendar day sampled at collection start. T
 
 Optional schema v1 fields statusName and statusDetail preserve the ESPN status code and original short text, including overtime. Interrupted fixtures use unknown as the legacy state to prevent false live or final scores. Duplicate event IDs reject the league response and invoke the existing retention path.
 
-### Recovery after a workspace restart
+### Provider clearance pending · December 27, 2026
+
+[ESPN](https://www.espn.com/) links to the [U.S. Disney Terms of Use](https://disneytermsofuse.com/english/) dated May 24, 2024. The section “Restrictions on Your Use of Disney’s Products”, item x, requires express written permission for automated access and extraction, including dataset compilation. The terms name ESPN. No separate authorization was identified in the three project READMEs. Technical access alone does not establish permission.
+
+Hold additional dispatches and supervisor recovery pending evidence covering the endpoints, polling frequency, snapshot retention, public Git history and redistribution through Pages. Review the existing GitHub schedule and direct browser requests separately. This draft does not disable either. If coverage is unavailable, use synthetic fixtures for engineering and evaluate a source with explicit compatible rights before resuming live validation. Do not commit credentials or private license documents.
+
+### Recovery after a workspace restart (after clearance)
 
 At the start of a development run on the designated Linux host, use a clean, pinned, tested checkout with the existing authenticated gh session. Run `TMPDIR=/tmp bash ensure-watch.sh` from that checkout. The monitor remains read-only and must never launch this command. The helper looks for both locks and a recent completed observer log entry. If both slots are free it starts the same locked supervisor and waits for an observation. An occupied slot with uncertain health returns an error. Inspect `/tmp/sc-watch-supervisor.log` and the latest collect.yml runs before intervening. Never remove occupied lock files.
 
