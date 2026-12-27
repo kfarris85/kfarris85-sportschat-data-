@@ -16,3 +16,9 @@ On the same Linux host with the default /tmp directory, run `bash watch.sh` from
 All eight requests share one Eastern calendar day sampled at collection start. The optional feed.day field identifies the requested slate. Only a successful dated empty array confirms an empty slate for that day. Never infer emptiness by filtering another date or an undated provider window. A retained feed keeps its own day and observation time. The latest snapshot covers today, so older dates still depend on direct provider access.
 
 Optional schema v1 fields statusName and statusDetail preserve the ESPN status code and original short text, including overtime. Interrupted fixtures use unknown as the legacy state to prevent false live or final scores. Duplicate event IDs reject the league response and invoke the existing retention path.
+
+### Recovery after a workspace restart
+
+At the start of a development run on the designated Linux host, use a clean, pinned, tested checkout with the existing authenticated gh session. Run `TMPDIR=/tmp bash ensure-watch.sh` from that checkout. The monitor remains read-only and must never launch this command. The helper looks for both locks and a recent completed observer log entry. If both slots are free it starts the same locked supervisor and waits for an observation. An occupied slot with uncertain health returns an error. Inspect `/tmp/sc-watch-supervisor.log` and the latest collect.yml runs before intervening. Never remove occupied lock files.
+
+A successful observation or dispatch does not confirm publication. Run `git fetch origin main` and `node audit.mjs` separately. A long gap must remain visible until it leaves the rolling window. This helper cannot wake a suspended host, survive a VM replacement or install itself as a startup service. Keep the 30-minute gate open after any interruption until a clean day is measured.
