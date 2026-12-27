@@ -22,3 +22,13 @@ test('one fresh league cannot mask a failed or retained league',()=>{
    assert.equal(due({generatedAt:epoch,feeds:[good,bad]},0),true);
  }
 });
+test('a new retrieval cannot reset the age of a cached response',()=>{
+ const now=1200000, recent=new Date(now).toISOString();
+ const feed={ok:true,observedAt:recent,responseAt:epoch};
+ const snapshot={generatedAt:recent,feeds:[feed]};
+ assert.equal(due(snapshot,now),true);
+ feed.responseAt=null;
+ assert.equal(due(snapshot,now),false);
+ feed.responseAt='invalid';
+ assert.equal(due(snapshot,now),true);
+});

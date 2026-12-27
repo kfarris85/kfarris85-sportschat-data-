@@ -15,3 +15,23 @@ export function measure(times,now=Date.now(),hours=24){
   return {covered,pass:covered&&!breaches.length,intervals:gaps.length,
     maxSeconds:gaps.length?Math.max(...gaps.map(g=>g.seconds)):null,breaches};
 }
+
+// Age immediately before each replacement, including the still-open interval.
+// Missing HTTP Date can only establish retrieval age, so report that separately.
+export function sourceAge(records,league,now=Date.now()){
+  const start=now-86400000;
+  let end=now,maxSeconds=null,retrievalOnly=0;
+  for(const record of records){
+    const feed=record.feeds.find(f=>f.league===league&&f.ok&&!f.retained);
+    if(!feed)continue;
+    const observed=Date.parse(feed.observedAt);
+    const response=Date.parse(feed.responseAt??feed.observedAt);
+    if(!Number.isFinite(observed)||!Number.isFinite(response)||response>observed+60000)
+      throw Error('Invalid source time for '+league);
+    if(feed.responseAt==null)retrievalOnly++;
+    maxSeconds=Math.max(maxSeconds??0,(end-Math.min(observed,response))/1000);
+    end=record.published;
+    if(end<=start)break;
+  }
+  return {pass:end<=start&&maxSeconds<=1800,maxSeconds,retrievalOnly};
+}

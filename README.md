@@ -8,6 +8,8 @@ Compare generatedAt (assembly), observedAt (league retrieval), responseAt (HTTP 
 
 Run git fetch origin main and then node audit.mjs in a full checkout. The audit fails closed on incomplete 24-hour history or any interval over 30 minutes in commit time, payload generation, or individual successful retrievals. It includes elapsed time since the latest observation. A retained feed does not count as a retrieval. Commit time approximates publication and does not measure CDN propagation. Use the Actions log to distinguish manual dispatch from scheduled delivery.
 
+The age check uses the earlier of retrieval and HTTP Date until the next successful publication or the audit time. It reports missing HTTP dates as retrievalOnly. The same 30-minute ceiling applies. The collector requests renewal at 20 minutes on either clock.
+
 ### Cloud watchdog handoff
 On the same Linux host with the default /tmp directory, run `bash watch.sh` from a clean, validated checkout under the existing gh login. Keep that checkout fixed while running. The supervisor reserves one slot, waits on the original trial lock, then checks immediately and every five minutes. Duplicate launches exit. Check the log for "Checking snapshot" to confirm takeover. A waiting supervisor has not yet taken over. The lock is local to this host. Do not launch a second host. After a restart check locks, the latest log and Actions before relaunching. No external scheduler or credentials are provisioned. The collector retries partial failures on the next delivered check.
 
