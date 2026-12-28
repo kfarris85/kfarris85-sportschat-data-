@@ -1,13 +1,24 @@
+function sourceTime(feed) {
+  const observed=Date.parse(feed?.observedAt);
+  return Math.min(observed,Date.parse(feed?.responseAt??feed?.observedAt));
+}
+
 export function buildSnapshot(results, keys, previous, now=new Date()) {
-  if (!results.some(r=>r.status==='fulfilled')) throw Error('All feeds failed, retaining snapshot');
   const feeds=results.map((result,i)=>{
     const league=keys[i];
-    if(result.status==='fulfilled') return {...result.value,ok:true};
     const old=previous?.schemaVersion===1 && previous.feeds.find(f=>f.league===league && f.ok);
-    const age=now-Date.parse(old?.observedAt);
-    if(age>=0 && age<86400000 && Array.isArray(old.events))
-      return {...old,retained:true,error:'Refresh failed'};
+    const age=now-sourceTime(old);
+    const usable=age>=0 && age<86400000 && Array.isArray(old.events);
+    const fresh=result.status==='fulfilled'?result.value:null;
+    // HTTP Date has second precision. Never order two different Eastern slates
+    // against one another, even when a new day has no games.
+    const older=usable && fresh?.responseAt!=null && old.day===fresh.day &&
+      Math.floor(sourceTime(fresh)/1000)<Math.floor(sourceTime(old)/1000);
+    if(fresh&&!older) return {...fresh,ok:true};
+    if(usable)
+      return {...old,retained:true,error:older?'Older provider response':'Refresh failed'};
     return {league,ok:false,error:'Feed unavailable',events:[]};
   });
+  if(!feeds.some(feed=>feed.ok&&!feed.retained)) throw Error('All feeds failed, retaining snapshot');
   return {schemaVersion:1,generatedAt:now.toISOString(),feeds};
 }

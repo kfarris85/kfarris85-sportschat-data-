@@ -10,3 +10,43 @@ test('partial outage preserves timestamp for less than one day',()=>{
  assert.equal(run(100)[1].ok,true);
 });
 test('complete outage blocks publication',()=>assert.throws(()=>buildSnapshot([fail],['NFL'],old)));
+
+const stamp=seconds=>new Date(seconds*1000).toISOString();
+const prior={...old.feeds[0],day:'2026-12-28',observedAt:stamp(1200),responseAt:stamp(1100)};
+const previous={schemaVersion:1,feeds:[prior]};
+const incoming=(seconds,day=prior.day)=>({status:'fulfilled',value:{
+ league:'NFL',day,observedAt:stamp(2400),responseAt:stamp(seconds),events:[{id:'new'}]
+}});
+
+test('a later download cannot overwrite a newer same-day source',()=>{
+ const feeds=buildSnapshot([incoming(900),good],['NFL','NBA'],previous,new Date(2400000)).feeds;
+ assert.equal(feeds[0].retained,true);
+ assert.equal(feeds[0].observedAt,prior.observedAt);
+ assert.equal(feeds[0].responseAt,prior.responseAt);
+ assert.deepEqual(feeds[0].events,prior.events);
+ assert.equal(feeds[1].ok,true);
+ assert.throws(()=>buildSnapshot([incoming(900)],['NFL'],previous,new Date(2400000)));
+});
+
+test('date rollover and same-second corrections are accepted',()=>{
+ for(const candidate of [incoming(900,'2026-12-29'),incoming(1100),incoming(1300)]){
+  const [feed]=buildSnapshot([candidate],['NFL'],previous,new Date(2400000)).feeds;
+  assert.equal(feed.retained,undefined);
+  assert.equal(feed.events[0].id,'new');
+ }
+});
+
+test('retention expires on the earlier of response and retrieval',()=>{
+ const run=seconds=>buildSnapshot([fail,good],['NFL','NBA'],previous,new Date(seconds*1000)).feeds[0];
+ assert.equal(run(1100+86399).retained,true);
+ assert.equal(run(1100+86400).ok,false);
+});
+
+test('missing HTTP date uses retrieval time without inventing provenance',()=>{
+ const noDate={...incoming(1100).value,responseAt:null};
+ const [feed]=buildSnapshot([{status:'fulfilled',value:noDate}],['NFL'],previous,new Date(2400000)).feeds;
+ assert.equal(feed.responseAt,null);
+ const baseline={schemaVersion:1,feeds:[{...prior,responseAt:null,observedAt:stamp(1200.8)}]};
+ assert.equal(buildSnapshot([incoming(1200)],['NFL'],baseline,new Date(2400000)).feeds[0].ok,true);
+ assert.throws(()=>buildSnapshot([incoming(1199)],['NFL'],baseline,new Date(2400000)));
+});
