@@ -1,3 +1,4 @@
+import {leagues} from './leagues.mjs';
 import {easternDay} from './calendar.mjs';
 // HTTP Date is the response origin time, not the time of the last scoring play.
 export function responseTime(headers, now=Date.now()){
@@ -8,9 +9,14 @@ export function responseTime(headers, now=Date.now()){
 }
 
 export function due(snapshot,now=Date.now()){
-  const recent=stamp=>Date.parse(stamp)<=now+60000&&now-Date.parse(stamp)<20*60000;
-  const t=Date.parse(snapshot?.generatedAt);
-  return !Number.isFinite(t)||t>now+60000||now-t>=20*60000||
-    !Array.isArray(snapshot.feeds)||!snapshot.feeds.length||
-    !snapshot.feeds.every(f=>f?.ok&&(!f.day||f.day===easternDay(now))&&!f.retained&&recent(f.observedAt)&&(f.responseAt==null||recent(f.responseAt)));
+  const recent=stamp=>typeof stamp==="string"&&Date.parse(stamp)<=now+60000&&now-Date.parse(stamp)<20*60000;
+  if(snapshot?.schemaVersion!==1||!recent(snapshot.generatedAt)||!Array.isArray(snapshot.feeds))return true;
+  const missing=new Set(Object.keys(leagues));
+  const day=easternDay(now);
+  for(const feed of snapshot.feeds){
+    if(!missing.delete(feed?.league)||feed.ok!==true||feed.retained||
+       feed.day!==day||!Array.isArray(feed.events)||!recent(feed.observedAt)||
+       (feed.responseAt!=null&&!recent(feed.responseAt)))return true;
+  }
+  return missing.size!==0;
 }

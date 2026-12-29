@@ -1,5 +1,6 @@
 import {responseTime} from './freshness.mjs';
-export const leagues={NFL:'football/nfl',NCAAF:'football/college-football',NBA:'basketball/nba',NCAAB:'basketball/mens-college-basketball',MLB:'baseball/mlb',NHL:'hockey/nhl',EPL:'soccer/eng.1',MLS:'soccer/usa.1'};
+import {leagues} from './leagues.mjs';
+export {leagues};
 export function normalize(payload,league,observedAt){
   if(!Array.isArray(payload?.events))throw Error('Missing events');
   const seen=new Set();
