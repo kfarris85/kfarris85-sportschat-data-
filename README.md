@@ -32,3 +32,7 @@ A successful observation or dispatch does not confirm publication. Run `git fetc
 ### Reading the rolling audit
 
 The UTC asOf timestamp anchors the trailing 24 hours. currentAgeSeconds reports the open interval. overdueSeconds counts only time inside that window beyond the 30-minute limit. A null duration means the baseline is missing. maxSeconds still reports the entire gap, including any portion before the window. A league's age uses the earlier of HTTP Date and retrieval time. An older cached response can already be overdue when published. Retained and failed feeds do not reset the clock. These metrics measure snapshot freshness, not public website uptime or play-by-play latency.
+
+### Duplicate dispatch protection
+
+The observer checks a host-local lock before requesting a run. A four-minute reservation starts before dispatch, covering overlapping checks, immediate restarts and ambiguous network failures while the Actions run list catches up. The regular five-minute check can retry when the reservation expires. Keep the same TMPDIR on one Linux host. This does not coordinate different hosts, wake a suspended VM or replace the workflow concurrency group.
