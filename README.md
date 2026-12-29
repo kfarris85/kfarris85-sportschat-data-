@@ -16,3 +16,7 @@ On the same Linux host with the default /tmp directory, run `bash watch.sh` from
 All eight requests share one Eastern calendar day sampled at collection start. The optional feed.day field identifies the requested slate. Only a successful dated empty array confirms an empty slate for that day. Never infer emptiness by filtering another date or an undated provider window. A retained feed keeps its own day and observation time. The latest snapshot covers today, so older dates still depend on direct provider access.
 
 Optional schema v1 fields statusName and statusDetail preserve the ESPN status code and original short text, including overtime. Interrupted fixtures use unknown as the legacy state to prevent false live or final scores. Duplicate event IDs reject the league response and invoke the existing retention path.
+
+### Reading the rolling audit
+
+The UTC asOf timestamp anchors the trailing 24 hours. currentAgeSeconds reports the open interval. overdueSeconds counts only time inside that window beyond the 30-minute limit. A null duration means the baseline is missing. maxSeconds still reports the entire gap, including any portion before the window. A league's age uses the earlier of HTTP Date and retrieval time. An older cached response can already be overdue when published. Retained and failed feeds do not reset the clock. These metrics measure snapshot freshness, not public website uptime or play-by-play latency.
