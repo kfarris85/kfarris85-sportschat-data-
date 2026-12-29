@@ -22,5 +22,5 @@ const leagues=Object.fromEntries(Object.keys(expected).map(league=>{
   const age=sourceAge(records,league,now);
   return [league,{pass:pass&&age.pass,maxSeconds,covered,age}];
 }));
-console.log(JSON.stringify({head:records[0].sha,publication,assembly,leagues},null,2));
+console.log(JSON.stringify({asOf:new Date(now).toISOString(),head:records[0].sha,publication,assembly,leagues},null,2));
 if(!publication.pass||!assembly.pass||!Object.values(leagues).every(l=>l.pass))process.exitCode=1;

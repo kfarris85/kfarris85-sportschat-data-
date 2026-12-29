@@ -9,11 +9,12 @@ const previous=await readFile('snapshots/latest.json','utf8').then(JSON.parse).c
 });
 const day=easternDay();
 const results=await Promise.allSettled(keys.map(key=>fetchLeague(key,day)));
-for(const [i,r] of results.entries()){
-  if(r.status==='rejected') console.warn('::warning::'+keys[i]+' collection failed');
-  else console.log(keys[i],r.value.events.length,r.value.observedAt);
-}
 const snapshot=buildSnapshot(results,keys,previous);
+for(const feed of snapshot.feeds){
+  if(!feed.ok||feed.retained) console.warn('::warning::'+feed.league+' '+feed.error);
+  if(feed.ok) console.log(feed.league,feed.retained?'retained':'accepted',
+    feed.events.length,feed.observedAt,feed.responseAt??'HTTP Date unavailable');
+}
 await mkdir('snapshots',{recursive:true});
 await writeFile('snapshots/latest.tmp',JSON.stringify(snapshot,null,2));
 await rename('snapshots/latest.tmp','snapshots/latest.json');

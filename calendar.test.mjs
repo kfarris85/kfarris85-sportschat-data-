@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {easternDay} from './calendar.mjs';
-import {fetchLeague} from './provider.mjs';
+import {fetchLeague,leagues} from './provider.mjs';
 import {due} from './freshness.mjs';
 
 test('spring and winter Eastern midnight use different UTC offsets',()=>{
@@ -11,7 +11,11 @@ test('spring and winter Eastern midnight use different UTC offsets',()=>{
 });
 test('midnight triggers a refresh even for a recent prior-day snapshot',()=>{
   const observedAt='2026-12-26T04:59Z';
-  assert.equal(due({generatedAt:observedAt,feeds:[{ok:true,observedAt,day:'2026-12-25'}]},Date.parse('2026-12-26T05:01Z')),true);
+  const snapshot={schemaVersion:1,generatedAt:observedAt,feeds:Object.keys(leagues).map(league=>({
+    league,events:[],ok:true,observedAt,day:'2026-12-25'
+  }))};
+  assert.equal(due(snapshot,Date.parse(observedAt)),false);
+  assert.equal(due(snapshot,Date.parse('2026-12-26T05:01Z')),true);
 });
 const game=date=>({date,id:date,competitions:[{competitors:['home','away'].map(homeAway=>({homeAway,team:{id:homeAway,displayName:homeAway}}))}]});
 const reply=events=>Response.json({events});
