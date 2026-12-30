@@ -1,6 +1,7 @@
+import {instant} from './calendar.mjs';
 function sourceTime(feed) {
-  const observed=Date.parse(feed?.observedAt);
-  return Math.min(observed,Date.parse(feed?.responseAt??feed?.observedAt));
+  const observed=instant(feed?.observedAt);
+  return Math.min(observed,instant(feed?.responseAt??feed?.observedAt));
 }
 
 export function buildSnapshot(results, keys, previous, now=new Date()) {
@@ -8,7 +9,8 @@ export function buildSnapshot(results, keys, previous, now=new Date()) {
     const league=keys[i];
     const old=previous?.schemaVersion===1 && previous.feeds.find(f=>f.league===league && f.ok);
     const age=now-sourceTime(old);
-    const usable=age>=0 && age<86400000 && Array.isArray(old.events);
+    const usable=age>=0 && age<86400000 && Array.isArray(old.events) &&
+      old.events.every(g=>Number.isFinite(instant(g?.start)));
     const fresh=result.status==='fulfilled'?result.value:null;
     // HTTP Date has second precision. Never order two different Eastern slates
     // against one another, even when a new day has no games.

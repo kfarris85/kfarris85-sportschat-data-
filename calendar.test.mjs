@@ -31,3 +31,10 @@ test('wrong-day payload is distinguishable from confirmed empty date',async()=>{
   const feed=await fetchLeague('NBA','2026-12-26',async()=>reply([]));
   assert.deepEqual(feed.events,[]);
 });
+
+test('one ambiguous or impossible start invalidates the slate before date filtering',async()=>{
+  for(const start of ['2026-12-26T15:00','2026-02-30T15:00Z','2026-12-26']){
+    await assert.rejects(fetchLeague('NBA','2026-12-26',async()=>
+      reply([game('2026-12-26T18:00-05:00'),game(start)])),/game time/);
+  }
+});

@@ -50,3 +50,16 @@ test('missing HTTP date uses retrieval time without inventing provenance',()=>{
  assert.equal(buildSnapshot([incoming(1200)],['NFL'],baseline,new Date(2400000)).feeds[0].ok,true);
  assert.throws(()=>buildSnapshot([incoming(1199)],['NFL'],baseline,new Date(2400000)));
 });
+
+test('a retained observation must have a valid calendar date and explicit zone',()=>{
+ const now=new Date('2026-03-02T16:00Z');
+ const feed={...old.feeds[0],observedAt:'2026-02-30T15:00Z'};
+ const result=buildSnapshot([fail,good],['NFL','NBA'],{schemaVersion:1,feeds:[feed]},now);
+ assert.equal(result.feeds[0].ok,false);
+});
+
+test('a previous feed with an ambiguous start cannot be retained',()=>{
+ const feed={...old.feeds[0],events:[{start:'1970-01-01T00:00'}]};
+ const result=buildSnapshot([fail,good],['NFL','NBA'],{schemaVersion:1,feeds:[feed]},new Date(100));
+ assert.equal(result.feeds[0].ok,false);
+});

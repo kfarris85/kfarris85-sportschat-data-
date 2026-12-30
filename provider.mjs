@@ -22,7 +22,7 @@ export function normalize(payload,league,observedAt){
   });
 }
 
-import {easternDay} from './calendar.mjs';
+import {easternDay,instant} from './calendar.mjs';
 
 export async function fetchLeague(league,day=easternDay(),fetcher=fetch){
   const path=leagues[league];
@@ -35,6 +35,7 @@ export async function fetchLeague(league,day=easternDay(),fetcher=fetch){
   const observedAt=new Date().toISOString();
   const responseAt=responseTime(response.headers);
   const games=normalize(payload,league,observedAt);
+  if(games.some(g=>!Number.isFinite(instant(g.start))))throw Error('Invalid game time');
   const events=games.filter(g=>easternDay(new Date(g.start))===day);
   if(games.length&&!events.length)throw Error('No games match requested date');
   return {league,day,observedAt,responseAt,events};

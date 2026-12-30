@@ -1,3 +1,4 @@
+import {instant} from './calendar.mjs';
 const limit=30*60000;
 
 // Only count time inside the audit window while this version was published.
@@ -34,8 +35,8 @@ export function sourceAge(records,league,now=Date.now()){
   for(const record of records){
     const feed=record.feeds.find(f=>f.league===league&&f.ok&&!f.retained);
     if(!feed)continue;
-    const observed=Date.parse(feed.observedAt);
-    const response=Date.parse(feed.responseAt??feed.observedAt);
+    const observed=instant(feed.observedAt);
+    const response=instant(feed.responseAt??feed.observedAt);
     if(!Number.isFinite(observed)||!Number.isFinite(response)||response>observed+60000)
       throw Error('Invalid source time for '+league);
     if(feed.responseAt==null)retrievalOnly++;

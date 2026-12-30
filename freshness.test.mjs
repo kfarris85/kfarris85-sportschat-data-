@@ -54,3 +54,16 @@ test('freshness requires one dated result per configured league, even on quiet d
  assert.equal(due({...s,generatedAt:[epoch]},0),true);
  assert.equal(due({...s,feeds:s.feeds.slice().reverse()},0),false);
 });
+
+test('ambiguous timestamps cannot suppress renewal',()=>{
+ const now=Date.parse('2026-03-02T15:00Z');
+ const malformed=complete(new Date(now).toISOString());
+ malformed.feeds[0].events=[{start:"2026-03-02T15:00"}];
+ assert.equal(due(malformed,now),true);
+ for(const field of ['generatedAt','observedAt','responseAt']){
+  const s=complete(new Date(now).toISOString());
+  assert.equal(due(s,now),false);
+  (field==='generatedAt'?s:s.feeds[0])[field]='2026-02-30T15:00Z';
+  assert.equal(due(s,now),true);
+ }
+});
