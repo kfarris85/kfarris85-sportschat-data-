@@ -24,5 +24,7 @@ while true; do
     75) ;; # Waiting for publication
     *) echo 'Observation failed, retrying in 60 seconds' >&2 ;;
   esac
-  sleep "$delay"
+  # A surviving timer must not hold either lock after a supervisor crash.
+  # The active check above deliberately inherits both to prevent overlap.
+  sleep "$delay" 8>&- 9>&-
 done

@@ -79,3 +79,31 @@ test('failed checks and pending publication retry before the next five-minute sl
   assert.equal(run.stderr.includes('Observation failed'),result===124||result===1);
  }
 });
+
+for(const active of [false,true])test(active?
+ 'an in-flight check keeps both locks after its supervisor dies':
+ 'a sleeping child cannot impersonate a crashed supervisor',
+ {skip:process.platform!=='linux'},async t=>{
+ const dir=mkdtempSync(join(tmpdir(),'sc-orphan-'));
+ copyFileSync('watch.sh',join(dir,'watch.sh'));
+ writeFileSync(join(dir,'timeout'),'#!/bin/sh\nexit 0\n',{mode:0o700});
+ writeFileSync(join(dir,active?'timeout':'sleep'),'#!/bin/sh\necho $$ > sleeper\nexec /bin/sleep 30\n',{mode:0o700});
+ const owner=spawn('bash',['watch.sh'],{cwd:dir,detached:true,stdio:'ignore',
+   env:{TMPDIR:dir,PATH:dir+':/usr/bin:/bin'}});
+ t.after(()=>{
+   try{process.kill(-owner.pid,'SIGTERM')}catch{}
+   rmSync(dir,{recursive:true,force:true});
+ });
+ const sleeper=join(dir,'sleeper');
+ for(let i=0;i<100&&!existsSync(sleeper);i++)await delay(30);
+ const pid=Number(readFileSync(sleeper,'utf8'));
+ assert.ok(pid>1);
+ const check=name=>spawnSync('flock',['-n',join(dir,name),'true']).status;
+ const locks=['sc-watch-supervisor.lock','sc-watch25.lock'];
+ assert.deepEqual(locks.map(check),[1,1]);
+ const exited=once(owner,'exit');
+ owner.kill('SIGKILL');
+ await exited;
+ process.kill(pid,0); // Child is still alive during the lock probes.
+ assert.deepEqual(locks.map(check),active?[1,1]:[0,0]);
+});
