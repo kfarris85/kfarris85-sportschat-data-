@@ -36,3 +36,7 @@ The UTC asOf timestamp anchors the trailing 24 hours. currentAgeSeconds reports 
 ### Duplicate dispatch protection
 
 The observer checks a host-local lock before requesting a run. A four-minute reservation starts before dispatch, covering overlapping checks, immediate restarts and ambiguous network failures while the Actions run list catches up. The supervisor normally checks every five minutes. After a failure or while publication is pending it checks again after 60 seconds. The dispatch reservation still applies. Keep the same TMPDIR on one Linux host. This does not coordinate different hosts, wake a suspended VM or replace the workflow concurrency group.
+
+### Diagnose gaps without dispatching collection
+
+After fetching main, run `node audit.mjs --schedule` with GitHub CLI read access to Actions. The optional schedule section lists scheduled main-branch collector runs created in the last 24 hours. It excludes manual dispatches. Creation gaps include the partial intervals at both window edges. The publication audit also includes the full interval crossing the left edge, so the maxima can differ. Start delay measures creation to the reported run start. Elapsed time measures creation to the last update for completed runs and can include retries. Missing pages fail the diagnostic. The original publication and freshness checks still determine acceptance, even when every scheduled run succeeds.
