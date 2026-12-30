@@ -16,12 +16,12 @@ test('simultaneous observers and a restart cannot double dispatch before Actions
 case "$*" in
   *latest.json*) echo '{"generatedAt":"2026-01-01T12:00:00Z","feeds":[]}' ;;
   *runs*) echo "$RUNS" ;;
-  "workflow run "*) echo sent >> "$TMPDIR/dispatches"; /bin/sleep 0.3 ;;
+  "workflow run "*) echo sent >> "$TMPDIR/dispatches"; if [ "$FAIL" = 1 ]; then exit 124; fi; /bin/sleep 0.3 ;;
   *) exit 1 ;;
 esac
 `,{mode:0o700});
-  const run=(runs=[])=>promisify(execFile)(process.execPath,['watchdog.mjs'],{
-    env:{TMPDIR:dir,PATH:dir,RUNS:JSON.stringify({workflow_runs:runs})},timeout:5000
+  const run=(runs=[],fail="0",args=[])=>promisify(execFile)(process.execPath,['watchdog.mjs',...args],{
+    env:{TMPDIR:dir,PATH:dir,FAIL:fail,RUNS:JSON.stringify({workflow_runs:runs})},timeout:5000
   });
   await run([{status:'in_progress'}]);
   await run([{status:'completed',created_at:new Date().toISOString()}]);
@@ -35,4 +35,8 @@ esac
   await run();
   await run();
   assert.equal(sent(),'sent\nsent\n');
+  writeFileSync(lock,String(Date.now()-241000));
+  await assert.rejects(run([],'1'));
+  await assert.rejects(run([],'0',['--supervised']),{code:75});
+  assert.equal(sent(),'sent\nsent\nsent\n');
 });

@@ -35,4 +35,4 @@ The UTC asOf timestamp anchors the trailing 24 hours. currentAgeSeconds reports 
 
 ### Duplicate dispatch protection
 
-The observer checks a host-local lock before requesting a run. A four-minute reservation starts before dispatch, covering overlapping checks, immediate restarts and ambiguous network failures while the Actions run list catches up. The regular five-minute check can retry when the reservation expires. Keep the same TMPDIR on one Linux host. This does not coordinate different hosts, wake a suspended VM or replace the workflow concurrency group.
+The observer checks a host-local lock before requesting a run. A four-minute reservation starts before dispatch, covering overlapping checks, immediate restarts and ambiguous network failures while the Actions run list catches up. The supervisor normally checks every five minutes. After a failure or while publication is pending it checks again after 60 seconds. The dispatch reservation still applies. Keep the same TMPDIR on one Linux host. This does not coordinate different hosts, wake a suspended VM or replace the workflow concurrency group.

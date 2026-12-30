@@ -62,3 +62,20 @@ test('startup restores a missing observer, preserves one owner and flags a faile
  assert.equal(ensure().status,1);
  assert.equal(readFileSync(join(dir,'checks'),'utf8'),'x');
 });
+
+test('failed checks and pending publication retry before the next five-minute slot',
+ {skip:process.platform!=='linux'},t=>{
+ const dir=mkdtempSync(join(tmpdir(),'sc-delay-'));
+ t.after(()=>rmSync(dir,{recursive:true,force:true}));
+ copyFileSync('watch.sh',join(dir,'watch.sh'));
+ // Simulate a stalled check without starting Node or contacting GitHub.
+ writeFileSync(join(dir,'timeout'),'#!/bin/sh\nexit "$RESULT"\n',{mode:0o700});
+ writeFileSync(join(dir,'sleep'),'#!/bin/sh\necho "sleep $1"\nexit 42\n',{mode:0o700});
+ for(const result of [124,1,75,0]){
+  const run=spawnSync('bash',['watch.sh'],{cwd:dir,timeout:4000,encoding:'utf8',
+    env:{PATH:dir+':/usr/bin:/bin',TMPDIR:dir,RESULT:String(result)}});
+  assert.equal(run.status,42,run.stderr);
+  assert.match(run.stdout,result===0?/sleep (299|300)/:/sleep 60/);
+  assert.equal(run.stderr.includes('Observation failed'),result===124||result===1);
+ }
+});

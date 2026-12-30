@@ -34,5 +34,8 @@ function dispatchIfIdle(){
     closeSync(fd);
   }
 }
-if(due(snapshot))dispatchIfIdle();
+if(due(snapshot)){
+  dispatchIfIdle();
+  if(process.argv.includes("--supervised"))process.exitCode=75;
+}
 console.log('Last publication',snapshot.generatedAt);
