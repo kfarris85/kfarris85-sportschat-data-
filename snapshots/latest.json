@@ -1,90 +1,139 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T03:39:33.191Z",
+  "generatedAt": "2026-12-31T11:39:37.298Z",
   "feeds": [
     {
       "league": "NFL",
-      "day": "2026-12-30",
-      "observedAt": "2026-12-31T03:39:33.130Z",
-      "responseAt": "2026-12-31T03:39:33.000Z",
-      "events": [],
+      "day": "2026-12-31",
+      "observedAt": "2026-12-31T11:39:37.102Z",
+      "responseAt": "2026-12-31T11:39:37.000Z",
+      "events": [
+        {
+          "id": "401873156",
+          "league": "NFL",
+          "start": "2027-01-01T01:15Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 8:15 PM EST",
+          "observedAt": "2026-12-31T11:39:37.102Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "4",
+              "name": "Cincinnati Bengals",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "33",
+              "name": "Baltimore Ravens",
+              "home": false,
+              "score": 0
+            }
+          ]
+        }
+      ],
       "ok": true
     },
     {
       "league": "NCAAF",
-      "day": "2026-12-30",
-      "observedAt": "2026-12-31T03:39:33.131Z",
-      "responseAt": "2026-12-31T03:39:33.000Z",
+      "day": "2026-12-31",
+      "observedAt": "2026-12-31T11:39:37.130Z",
+      "responseAt": "2026-12-31T11:39:37.000Z",
       "events": [
         {
-          "id": "401874299",
+          "id": "401874429",
           "league": "NCAAF",
-          "start": "2026-12-31T00:30Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "10:04 - 4th",
-          "observedAt": "2026-12-31T03:39:33.131Z",
+          "start": "2026-12-31T17:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 12:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.130Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "254",
-              "name": "Utah Utes",
+              "id": "158",
+              "name": "Nebraska Cornhuskers",
               "home": true,
-              "score": 21
+              "score": 0
             },
             {
-              "id": "2390",
-              "name": "Miami Hurricanes",
+              "id": "57",
+              "name": "Florida Gators",
               "home": false,
-              "score": 18
+              "score": 0
             }
           ]
         },
         {
-          "id": "401874427",
+          "id": "401874396",
           "league": "NCAAF",
-          "start": "2026-12-30T16:30Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.131Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.130Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2",
-              "name": "Auburn Tigers",
+              "id": "26",
+              "name": "UCLA Bruins",
               "home": true,
-              "score": 61
+              "score": 0
             },
             {
-              "id": "97",
-              "name": "Louisville Cardinals",
+              "id": "2567",
+              "name": "SMU Mustangs",
               "home": false,
-              "score": 17
+              "score": 0
             }
           ]
         },
         {
-          "id": "401874428",
+          "id": "401874430",
           "league": "NCAAF",
-          "start": "2026-12-30T20:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.131Z",
+          "start": "2026-12-31T20:45Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 3:45 PM EST",
+          "observedAt": "2026-12-31T11:39:37.130Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "96",
-              "name": "Kentucky Wildcats",
+              "id": "145",
+              "name": "Ole Miss Rebels",
               "home": true,
-              "score": 20
+              "score": 0
             },
             {
-              "id": "213",
-              "name": "Penn State Nittany Lions",
+              "id": "30",
+              "name": "USC Trojans",
               "home": false,
-              "score": 27
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401874431",
+          "league": "NCAAF",
+          "start": "2027-01-01T00:30Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 7:30 PM EST",
+          "observedAt": "2026-12-31T11:39:37.130Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "142",
+              "name": "Missouri Tigers",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "239",
+              "name": "Baylor Bears",
+              "home": false,
+              "score": 0
             }
           ]
         }
@@ -93,151 +142,223 @@
     },
     {
       "league": "NBA",
-      "day": "2026-12-30",
-      "observedAt": "2026-12-31T03:39:33.184Z",
-      "responseAt": "2026-12-31T03:39:33.000Z",
+      "day": "2026-12-31",
+      "observedAt": "2026-12-31T11:39:37.145Z",
+      "responseAt": "2026-12-31T11:39:37.000Z",
       "events": [
         {
-          "id": "401910220",
+          "id": "401910226",
           "league": "NBA",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.184Z",
+          "start": "2026-12-31T18:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 1:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.145Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "8",
-              "name": "Detroit Pistons",
+              "id": "30",
+              "name": "Charlotte Hornets",
               "home": true,
-              "score": 115
+              "score": 0
             },
+            {
+              "id": "24",
+              "name": "San Antonio Spurs",
+              "home": false,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401910227",
+          "league": "NBA",
+          "start": "2026-12-31T20:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 3:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.145Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "1",
+              "name": "Atlanta Hawks",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "15",
+              "name": "Milwaukee Bucks",
+              "home": false,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401910228",
+          "league": "NBA",
+          "start": "2026-12-31T20:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 3:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.145Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "5",
+              "name": "Cleveland Cavaliers",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "12",
+              "name": "LA Clippers",
+              "home": false,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401910229",
+          "league": "NBA",
+          "start": "2026-12-31T20:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 3:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.145Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "11",
+              "name": "Indiana Pacers",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "19",
+              "name": "Orlando Magic",
+              "home": false,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401910230",
+          "league": "NBA",
+          "start": "2026-12-31T21:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.145Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "16",
+              "name": "Minnesota Timberwolves",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "7",
+              "name": "Denver Nuggets",
+              "home": false,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401910231",
+          "league": "NBA",
+          "start": "2026-12-31T23:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 6:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.145Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "23",
+              "name": "Sacramento Kings",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "17",
+              "name": "Brooklyn Nets",
+              "home": false,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401910232",
+          "league": "NBA",
+          "start": "2027-01-01T01:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 8:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.145Z",
+          "source": "ESPN",
+          "teams": [
             {
               "id": "3",
               "name": "New Orleans Pelicans",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "13",
+              "name": "Los Angeles Lakers",
               "home": false,
-              "score": 97
+              "score": 0
             }
           ]
         },
         {
-          "id": "401910221",
+          "id": "401910233",
           "league": "NBA",
-          "start": "2026-12-31T00:30Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.184Z",
+          "start": "2027-01-01T01:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 8:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.145Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "28",
-              "name": "Toronto Raptors",
+              "id": "25",
+              "name": "Oklahoma City Thunder",
               "home": true,
-              "score": 113
+              "score": 0
             },
             {
-              "id": "27",
-              "name": "Washington Wizards",
+              "id": "14",
+              "name": "Miami Heat",
               "home": false,
-              "score": 100
+              "score": 0
             }
           ]
         },
         {
-          "id": "401910222",
+          "id": "401910234",
           "league": "NBA",
-          "start": "2026-12-31T01:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.184Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "4",
-              "name": "Chicago Bulls",
-              "home": true,
-              "score": 100
-            },
-            {
-              "id": "2",
-              "name": "Boston Celtics",
-              "home": false,
-              "score": 115
-            }
-          ]
-        },
-        {
-          "id": "401910223",
-          "league": "NBA",
-          "start": "2026-12-31T02:00Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "5:33 - 3rd",
-          "observedAt": "2026-12-31T03:39:33.184Z",
+          "start": "2027-01-01T02:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 9:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.145Z",
           "source": "ESPN",
           "teams": [
             {
               "id": "21",
               "name": "Phoenix Suns",
               "home": true,
-              "score": 71
-            },
-            {
-              "id": "20",
-              "name": "Philadelphia 76ers",
-              "home": false,
-              "score": 77
-            }
-          ]
-        },
-        {
-          "id": "401910224",
-          "league": "NBA",
-          "start": "2026-12-31T02:00Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "8:56 - 3rd",
-          "observedAt": "2026-12-31T03:39:33.184Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "26",
-              "name": "Utah Jazz",
-              "home": true,
-              "score": 66
+              "score": 0
             },
             {
               "id": "18",
               "name": "New York Knicks",
               "home": false,
-              "score": 69
-            }
-          ]
-        },
-        {
-          "id": "401910225",
-          "league": "NBA",
-          "start": "2026-12-31T03:00Z",
-          "status": "in",
-          "statusName": "STATUS_END_PERIOD",
-          "statusDetail": "End of 1st",
-          "observedAt": "2026-12-31T03:39:33.184Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "9",
-              "name": "Golden State Warriors",
-              "home": true,
-              "score": 30
-            },
-            {
-              "id": "10",
-              "name": "Houston Rockets",
-              "home": false,
-              "score": 30
+              "score": 0
             }
           ]
         }
@@ -246,1231 +367,1135 @@
     },
     {
       "league": "NCAAB",
-      "day": "2026-12-30",
-      "observedAt": "2026-12-31T03:39:33.190Z",
-      "responseAt": "2026-12-31T03:39:33.000Z",
+      "day": "2026-12-31",
+      "observedAt": "2026-12-31T11:39:37.114Z",
+      "responseAt": "2026-12-31T11:39:37.000Z",
       "events": [
         {
-          "id": "401927335",
+          "id": "401932056",
           "league": "NCAAB",
-          "start": "2026-12-31T01:00Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "1:23 - 2OT",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T18:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 1:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2350",
-              "name": "Loyola Chicago Ramblers",
+              "id": "47",
+              "name": "Howard Bison",
               "home": true,
-              "score": 85
+              "score": 0
             },
             {
-              "id": "45",
-              "name": "George Washington Revolutionaries",
+              "id": "2075",
+              "name": "Bowie State Bulldogs",
               "home": false,
-              "score": 91
+              "score": 0
             }
           ]
         },
         {
-          "id": "401921017",
+          "id": "401926829",
           "league": "NCAAB",
-          "start": "2026-12-31T01:30Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "3:30 - 2nd",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T18:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 1:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "140",
-              "name": "Kansas City Roos",
+              "id": "2261",
+              "name": "Hampton Pirates",
               "home": true,
-              "score": 80
+              "score": 0
             },
             {
-              "id": "2876",
-              "name": "Lincoln (MO) Blue Tigers",
+              "id": "131784",
+              "name": "Regent Regent Royals",
               "home": false,
-              "score": 68
+              "score": 0
             }
           ]
         },
         {
-          "id": "401929414",
+          "id": "401924709",
           "league": "NCAAB",
-          "start": "2026-12-31T02:00Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "5:13 - 2nd",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T18:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 1:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "155",
-              "name": "North Dakota Fighting Hawks",
+              "id": "171",
+              "name": "Columbia Lions",
               "home": true,
-              "score": 119
+              "score": 0
             },
             {
-              "id": "2399",
-              "name": "Minnesota Morris Cougars",
+              "id": "108862",
+              "name": "Sarah Lawrence Gryphons",
               "home": false,
-              "score": 56
+              "score": 0
             }
           ]
         },
         {
-          "id": "401911577",
+          "id": "401911960",
           "league": "NCAAB",
-          "start": "2026-12-31T02:00Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "6:29 - 2nd",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T18:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 1:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2630",
-              "name": "UT Martin Skyhawks",
+              "id": "2247",
+              "name": "Georgia State Panthers",
               "home": true,
-              "score": 66
+              "score": 0
             },
             {
-              "id": "2413",
-              "name": "Morehead State Eagles",
+              "id": "2572",
+              "name": "Southern Miss Golden Eagles",
               "home": false,
-              "score": 51
+              "score": 0
             }
           ]
         },
         {
-          "id": "401911563",
+          "id": "401911957",
           "league": "NCAAB",
-          "start": "2026-12-31T02:00Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "8:58 - 2nd",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T18:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 1:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2565",
-              "name": "SIU Edwardsville Cougars",
+              "id": "2026",
+              "name": "App State Mountaineers",
               "home": true,
-              "score": 60
+              "score": 0
             },
             {
-              "id": "2815",
-              "name": "Lindenwood Lions",
+              "id": "2653",
+              "name": "Troy Trojans",
               "home": false,
-              "score": 45
+              "score": 0
             }
           ]
         },
         {
-          "id": "401927749",
+          "id": "401905212",
           "league": "NCAAB",
-          "start": "2026-12-31T02:30Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "0:40 - 1st",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T18:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 1:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "235",
-              "name": "Memphis Tigers",
+              "id": "2619",
+              "name": "Stony Brook Seawolves",
               "home": true,
-              "score": 43
+              "score": 0
             },
             {
-              "id": "151",
-              "name": "East Carolina Pirates",
+              "id": "2405",
+              "name": "Monmouth Hawks",
               "home": false,
-              "score": 33
+              "score": 0
             }
           ]
         },
         {
-          "id": "401929195",
+          "id": "401929398",
           "league": "NCAAB",
-          "start": "2026-12-31T03:00Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "7:39 - 1st",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "204",
-              "name": "Oregon State Beavers",
+              "id": "2437",
+              "name": "Omaha Mavericks",
               "home": true,
-              "score": 41
+              "score": 0
             },
             {
-              "id": "2848",
-              "name": "Western Oregon Wolves",
+              "id": "123350",
+              "name": "Park University Gilbert Buccaneers",
               "home": false,
-              "score": 22
+              "score": 0
             }
           ]
         },
         {
-          "id": "401918098",
+          "id": "401929393",
           "league": "NCAAB",
-          "start": "2026-12-31T00:30Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "59",
-              "name": "Georgia Tech Yellow Jackets",
+              "id": "2449",
+              "name": "North Dakota State Bison",
               "home": true,
-              "score": 60
+              "score": 0
             },
             {
-              "id": "150",
-              "name": "Duke Blue Devils",
+              "id": "507",
+              "name": "Concordia (NE) Clippers",
               "home": false,
-              "score": 80
+              "score": 0
             }
           ]
         },
         {
-          "id": "401920581",
+          "id": "401921113",
           "league": "NCAAB",
-          "start": "2026-12-30T23:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2507",
-              "name": "Providence Friars",
+              "id": "91",
+              "name": "Bellarmine Knights",
               "home": true,
-              "score": 79
+              "score": 0
             },
             {
-              "id": "2599",
-              "name": "St. John's Red Storm",
+              "id": "2453",
+              "name": "North Alabama Lions",
               "home": false,
-              "score": 58
+              "score": 0
             }
           ]
         },
         {
-          "id": "401921892",
+          "id": "401917960",
           "league": "NCAAB",
-          "start": "2026-12-30T23:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2509",
-              "name": "Purdue Boilermakers",
+              "id": "2511",
+              "name": "Queens University Royals",
               "home": true,
-              "score": 81
+              "score": 0
             },
             {
-              "id": "30",
-              "name": "USC Trojans",
+              "id": "2046",
+              "name": "Austin Peay Governors",
               "home": false,
-              "score": 76
+              "score": 0
             }
           ]
         },
         {
-          "id": "401926066",
+          "id": "401917947",
           "league": "NCAAB",
-          "start": "2026-12-30T19:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "158",
-              "name": "Nebraska Cornhuskers",
+              "id": "2110",
+              "name": "Central Arkansas Bears",
               "home": true,
-              "score": 93
+              "score": 0
             },
             {
-              "id": "2441",
-              "name": "New Haven Chargers",
+              "id": "526",
+              "name": "Florida Gulf Coast Eagles",
               "home": false,
-              "score": 53
+              "score": 0
             }
           ]
         },
         {
-          "id": "401925736",
+          "id": "401911963",
           "league": "NCAAB",
-          "start": "2026-12-30T17:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "130",
-              "name": "Michigan Wolverines",
+              "id": "295",
+              "name": "Old Dominion Monarchs",
               "home": true,
-              "score": 86
+              "score": 0
             },
             {
-              "id": "2649",
-              "name": "Toledo Rockets",
+              "id": "2433",
+              "name": "UL Monroe Warhawks",
               "home": false,
-              "score": 61
+              "score": 0
             }
           ]
         },
         {
-          "id": "401911837",
+          "id": "401911961",
           "league": "NCAAB",
-          "start": "2026-12-30T18:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2717",
-              "name": "Western Carolina Catamounts",
+              "id": "256",
+              "name": "James Madison Dukes",
               "home": true,
-              "score": 73
+              "score": 0
             },
             {
-              "id": "236",
-              "name": "Chattanooga Mocs",
+              "id": "2032",
+              "name": "Arkansas State Red Wolves",
               "home": false,
-              "score": 72
+              "score": 0
             }
           ]
         },
         {
-          "id": "401929052",
+          "id": "401905215",
           "league": "NCAAB",
-          "start": "2026-12-30T19:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2710",
-              "name": "Western Illinois Leathernecks",
+              "id": "350",
+              "name": "UNC Wilmington Seahawks",
               "home": true,
-              "score": 104
+              "score": 0
             },
             {
-              "id": "510",
-              "name": "Culver Stockton Wildcats",
+              "id": "2097",
+              "name": "Campbell Fighting Camels",
               "home": false,
-              "score": 76
+              "score": 0
             }
           ]
         },
         {
-          "id": "401927750",
+          "id": "401905214",
           "league": "NCAAB",
-          "start": "2026-12-30T19:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "242",
-              "name": "Rice Owls",
+              "id": "2210",
+              "name": "Elon Phoenix",
               "home": true,
-              "score": 60
+              "score": 0
             },
             {
-              "id": "218",
-              "name": "Temple Owls",
+              "id": "2448",
+              "name": "North Carolina A&T Aggies",
               "home": false,
-              "score": 59
+              "score": 0
             }
           ]
         },
         {
-          "id": "401921291",
+          "id": "401905213",
           "league": "NCAAB",
-          "start": "2026-12-30T19:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "107",
-              "name": "Holy Cross Crusaders",
+              "id": "2729",
+              "name": "William & Mary Tribe",
               "home": true,
-              "score": 56
+              "score": 0
             },
             {
-              "id": "349",
-              "name": "Army Black Knights",
+              "id": "2182",
+              "name": "Drexel Dragons",
               "home": false,
-              "score": 75
+              "score": 0
             }
           ]
         },
         {
-          "id": "401921271",
+          "id": "401920885",
           "league": "NCAAB",
-          "start": "2026-12-30T19:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T20:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 3:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2352",
-              "name": "Loyola Maryland Greyhounds",
+              "id": "250",
+              "name": "UT Arlington Mavericks",
               "home": true,
-              "score": 70
+              "score": 0
             },
             {
-              "id": "104",
-              "name": "Boston University Terriers",
+              "id": "294",
+              "name": "Jacksonville Dolphins",
               "home": false,
-              "score": 77
+              "score": 0
             }
           ]
         },
         {
-          "id": "401918097",
+          "id": "401917911",
           "league": "NCAAB",
-          "start": "2026-12-30T19:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T20:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 3:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "87",
-              "name": "Notre Dame Fighting Irish",
+              "id": "288",
+              "name": "Lipscomb Bisons",
               "home": true,
-              "score": 60
+              "score": 0
             },
             {
-              "id": "24",
-              "name": "Stanford Cardinal",
+              "id": "2698",
+              "name": "West Georgia Wolves",
               "home": false,
-              "score": 49
+              "score": 0
             }
           ]
         },
         {
-          "id": "401921891",
+          "id": "401911959",
           "league": "NCAAB",
-          "start": "2026-12-30T21:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T20:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 3:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "194",
-              "name": "Ohio State Buckeyes",
+              "id": "290",
+              "name": "Georgia Southern Eagles",
               "home": true,
-              "score": 94
+              "score": 0
             },
             {
-              "id": "2483",
-              "name": "Oregon Ducks",
+              "id": "309",
+              "name": "Louisiana Ragin' Cajuns",
               "home": false,
-              "score": 76
+              "score": 0
             }
           ]
         },
         {
-          "id": "401921248",
+          "id": "401911958",
           "league": "NCAAB",
-          "start": "2026-12-30T21:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T20:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 3:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2426",
-              "name": "Navy Midshipmen",
+              "id": "324",
+              "name": "Coastal Carolina Chanticleers",
               "home": true,
-              "score": 69
+              "score": 0
             },
             {
-              "id": "322",
-              "name": "Lafayette Leopards",
+              "id": "2348",
+              "name": "Louisiana Tech Bulldogs",
               "home": false,
-              "score": 67
+              "score": 0
             }
           ]
         },
         {
-          "id": "401920580",
+          "id": "401905606",
           "league": "NCAAB",
-          "start": "2026-12-30T21:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T20:30Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 3:30 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "305",
-              "name": "DePaul Blue Demons",
+              "id": "2534",
+              "name": "Sam Houston Bearkats",
               "home": true,
-              "score": 73
+              "score": 0
             },
             {
-              "id": "2550",
-              "name": "Seton Hall Pirates",
+              "id": "2623",
+              "name": "Missouri State Bears",
               "home": false,
-              "score": 64
+              "score": 0
             }
           ]
         },
         {
-          "id": "401918096",
+          "id": "401922259",
           "league": "NCAAB",
-          "start": "2026-12-30T21:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T21:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "153",
-              "name": "North Carolina Tar Heels",
+              "id": "2697",
+              "name": "West Florida Argonauts",
               "home": true,
-              "score": 79
+              "score": 0
             },
             {
-              "id": "25",
-              "name": "California Golden Bears",
+              "id": "2198",
+              "name": "Eastern Kentucky Colonels",
               "home": false,
-              "score": 62
+              "score": 0
             }
           ]
         },
         {
-          "id": "401924926",
+          "id": "401917975",
           "league": "NCAAB",
-          "start": "2026-12-30T21:30Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T21:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2329",
-              "name": "Lehigh Mountain Hawks",
+              "id": "2000",
+              "name": "Abilene Christian Wildcats",
               "home": true,
-              "score": 68
+              "score": 0
             },
             {
-              "id": "44",
-              "name": "American University Eagles",
+              "id": "2454",
+              "name": "North Florida Ospreys",
               "home": false,
-              "score": 78
+              "score": 0
             }
           ]
         },
         {
-          "id": "401919216",
+          "id": "401917391",
           "league": "NCAAB",
-          "start": "2026-12-30T23:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T21:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2754",
-              "name": "Youngstown State Penguins",
+              "id": "16",
+              "name": "Sacramento State Hornets",
               "home": true,
-              "score": 74
+              "score": 0
             },
             {
-              "id": "2459",
-              "name": "Northern Illinois Huskies",
+              "id": "2463",
+              "name": "Cal State Northridge Matadors",
               "home": false,
-              "score": 77
+              "score": 0
             }
           ]
         },
         {
-          "id": "401911838",
+          "id": "401917390",
           "league": "NCAAB",
-          "start": "2026-12-30T23:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T21:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2747",
-              "name": "Wofford Terriers",
+              "id": "3084",
+              "name": "Utah Valley Wolverines",
               "home": true,
-              "score": 79
+              "score": 0
             },
             {
-              "id": "2635",
-              "name": "Tennessee Tech Golden Eagles",
+              "id": "2934",
+              "name": "Cal State Bakersfield Roadrunners",
               "home": false,
-              "score": 81
+              "score": 0
             }
           ]
         },
         {
-          "id": "401911836",
+          "id": "401913430",
           "league": "NCAAB",
-          "start": "2026-12-30T23:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T21:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2678",
-              "name": "VMI Keydets",
+              "id": "2692",
+              "name": "Weber State Wildcats",
               "home": true,
-              "score": 78
+              "score": 0
             },
             {
-              "id": "231",
-              "name": "Furman Paladins",
+              "id": "2464",
+              "name": "Northern Arizona Lumberjacks",
               "home": false,
-              "score": 83
+              "score": 0
             }
           ]
         },
         {
-          "id": "401911835",
+          "id": "401913429",
           "league": "NCAAB",
-          "start": "2026-12-30T23:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T21:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2382",
-              "name": "Mercer Bears",
+              "id": "147",
+              "name": "Montana State Bobcats",
               "home": true,
-              "score": 80
+              "score": 0
             },
             {
-              "id": "2193",
-              "name": "East Tennessee State Buccaneers",
+              "id": "2502",
+              "name": "Portland State Vikings",
               "home": false,
-              "score": 82
+              "score": 0
             }
           ]
         },
         {
-          "id": "401911067",
+          "id": "401911962",
           "league": "NCAAB",
-          "start": "2026-12-30T23:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T21:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "113",
-              "name": "Massachusetts Minutemen",
+              "id": "276",
+              "name": "Marshall Thundering Herd",
               "home": true,
-              "score": 70
+              "score": 0
             },
             {
-              "id": "2006",
-              "name": "Akron Zips",
+              "id": "6",
+              "name": "South Alabama Jaguars",
               "home": false,
-              "score": 81
+              "score": 0
             }
           ]
         },
         {
-          "id": "401929422",
+          "id": "401905603",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T21:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "50",
-              "name": "Florida A&M Rattlers",
+              "id": "166",
+              "name": "New Mexico State Aggies",
               "home": true,
-              "score": 74
+              "score": 0
             },
             {
-              "id": "7639",
-              "name": "Thomas Night Hawks",
+              "id": "2229",
+              "name": "Florida International Panthers",
               "home": false,
-              "score": 84
+              "score": 0
             }
           ]
         },
         {
-          "id": "401927339",
+          "id": "401905211",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T21:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2230",
-              "name": "Fordham Rams",
+              "id": "232",
+              "name": "Charleston Cougars",
               "home": true,
-              "score": 91
+              "score": 0
             },
             {
-              "id": "139",
-              "name": "Saint Louis Billikens",
+              "id": "111",
+              "name": "Northeastern Huskies",
               "home": false,
-              "score": 82
+              "score": 0
             }
           ]
         },
         {
-          "id": "401927338",
+          "id": "401911547",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T21:30Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 4:30 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2244",
-              "name": "George Mason Patriots",
+              "id": "2197",
+              "name": "Eastern Illinois Panthers",
               "home": true,
-              "score": 87
+              "score": 0
             },
             {
-              "id": "257",
-              "name": "Richmond Spiders",
+              "id": "2546",
+              "name": "Southeast Missouri State Redhawks",
               "home": false,
-              "score": 74
+              "score": 0
             }
           ]
         },
         {
-          "id": "401927337",
+          "id": "401929147",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T22:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 5:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2603",
-              "name": "Saint Joseph's Hawks",
+              "id": "21",
+              "name": "San Diego State Aztecs",
               "home": true,
-              "score": 75
+              "score": 0
             },
             {
-              "id": "227",
-              "name": "Rhode Island Rams",
+              "id": "109670",
+              "name": "Life Pacific Warriors",
               "home": false,
-              "score": 62
+              "score": 0
             }
           ]
         },
         {
-          "id": "401927336",
+          "id": "401920582",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T22:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 5:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2168",
-              "name": "Dayton Flyers",
+              "id": "156",
+              "name": "Creighton Bluejays",
               "home": true,
-              "score": 81
+              "score": 0
             },
             {
-              "id": "2325",
-              "name": "La Salle Explorers",
+              "id": "269",
+              "name": "Marquette Golden Eagles",
               "home": false,
-              "score": 66
+              "score": 0
             }
           ]
         },
         {
-          "id": "401927334",
+          "id": "401917387",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T22:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 5:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2184",
-              "name": "Duquesne Dukes",
+              "id": "2239",
+              "name": "Cal State Fullerton Titans",
               "home": true,
-              "score": 57
+              "score": 0
             },
             {
-              "id": "2166",
-              "name": "Davidson Wildcats",
+              "id": "28",
+              "name": "UC San Diego Tritons",
               "home": false,
-              "score": 85
+              "score": 0
             }
           ]
         },
         {
-          "id": "401925667",
+          "id": "401917386",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T22:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 5:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2011",
-              "name": "Alabama State Hornets",
+              "id": "27",
+              "name": "UC Riverside Highlanders",
               "home": true,
-              "score": 72
+              "score": 0
             },
             {
-              "id": "2625",
-              "name": "Talladega Tornadoes",
+              "id": "13",
+              "name": "Cal Poly Mustangs",
               "home": false,
-              "score": 70
+              "score": 0
             }
           ]
         },
         {
-          "id": "401920780",
+          "id": "401913426",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T22:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 5:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2083",
-              "name": "Bucknell Bison",
+              "id": "331",
+              "name": "Eastern Washington Eagles",
               "home": true,
-              "score": 45
+              "score": 0
             },
             {
-              "id": "2142",
-              "name": "Colgate Raiders",
+              "id": "253",
+              "name": "Southern Utah Thunderbirds",
               "home": false,
-              "score": 68
+              "score": 0
             }
           ]
         },
         {
-          "id": "401919219",
+          "id": "401905604",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T22:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 5:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2870",
-              "name": "Purdue Fort Wayne Mastodons",
+              "id": "55",
+              "name": "Jacksonville State Gamecocks",
               "home": true,
-              "score": 59
+              "score": 0
             },
             {
-              "id": "2523",
-              "name": "Robert Morris Colonials",
+              "id": "2393",
+              "name": "Middle Tennessee Blue Raiders",
               "home": false,
-              "score": 65
+              "score": 0
             }
           ]
         },
         {
-          "id": "401919218",
+          "id": "401927752",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T23:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 6:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "325",
-              "name": "Cleveland State Vikings",
+              "id": "2226",
+              "name": "Florida Atlantic Owls",
               "home": true,
-              "score": 66
+              "score": 0
             },
             {
-              "id": "2750",
-              "name": "Wright State Raiders",
+              "id": "2429",
+              "name": "Charlotte 49ers",
               "home": false,
-              "score": 100
+              "score": 0
             }
           ]
         },
         {
-          "id": "401919217",
+          "id": "401917388",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T23:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 6:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "94",
-              "name": "Northern Kentucky Norse",
+              "id": "299",
+              "name": "Long Beach State Beach",
               "home": true,
-              "score": 78
+              "score": 0
             },
             {
-              "id": "85",
-              "name": "IU Indianapolis Jaguars",
+              "id": "300",
+              "name": "UC Irvine Anteaters",
               "home": false,
-              "score": 79
+              "score": 0
             }
           ]
         },
         {
-          "id": "401919215",
+          "id": "401913428",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T23:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 6:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2174",
-              "name": "Detroit Mercy Titans",
+              "id": "149",
+              "name": "Montana Grizzlies",
               "home": true,
-              "score": 80
+              "score": 0
             },
             {
-              "id": "270",
-              "name": "Milwaukee Panthers",
+              "id": "2458",
+              "name": "Northern Colorado Bears",
               "home": false,
-              "score": 86
+              "score": 0
             }
           ]
         },
         {
-          "id": "401919214",
+          "id": "401905605",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2026-12-31T23:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 6:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2473",
-              "name": "Oakland Golden Grizzlies",
+              "id": "338",
+              "name": "Kennesaw State Owls",
               "home": true,
-              "score": 72
+              "score": 0
             },
             {
-              "id": "2739",
-              "name": "Green Bay Phoenix",
+              "id": "98",
+              "name": "Western Kentucky Hilltoppers",
               "home": false,
-              "score": 57
+              "score": 0
             }
           ]
         },
         {
-          "id": "401911834",
+          "id": "401920583",
           "league": "NCAAB",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2027-01-01T00:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 7:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2430",
-              "name": "UNC Greensboro Spartans",
+              "id": "2086",
+              "name": "Butler Bulldogs",
               "home": true,
-              "score": 77
+              "score": 0
             },
             {
-              "id": "2643",
-              "name": "The Citadel Bulldogs",
+              "id": "41",
+              "name": "UConn Huskies",
               "home": false,
-              "score": 69
+              "score": 0
             }
           ]
         },
         {
-          "id": "401927748",
+          "id": "401927753",
           "league": "NCAAB",
-          "start": "2026-12-31T00:30Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2027-01-01T01:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 8:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "5",
-              "name": "UAB Blazers",
+              "id": "2724",
+              "name": "Wichita State Shockers",
               "home": true,
-              "score": 80
+              "score": 0
             },
             {
-              "id": "2655",
-              "name": "Tulane Green Wave",
+              "id": "249",
+              "name": "North Texas Mean Green",
               "home": false,
-              "score": 81
+              "score": 0
             }
           ]
         },
         {
-          "id": "401926160",
+          "id": "401924727",
           "league": "NCAAB",
-          "start": "2026-12-31T00:30Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2027-01-01T01:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 8:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2535",
-              "name": "Samford Bulldogs",
+              "id": "2250",
+              "name": "Gonzaga Bulldogs",
               "home": true,
-              "score": 108
+              "score": 0
             },
             {
-              "id": "2157",
-              "name": "Covenant Fighting Scots",
+              "id": "172",
+              "name": "Cornell Big Red",
               "home": false,
-              "score": 79
+              "score": 0
             }
           ]
         },
         {
-          "id": "401927751",
+          "id": "401913427",
           "league": "NCAAB",
-          "start": "2026-12-31T01:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2027-01-01T01:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 8:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "202",
-              "name": "Tulsa Golden Hurricane",
+              "id": "70",
+              "name": "Idaho Vandals",
               "home": true,
-              "score": 87
+              "score": 0
             },
             {
-              "id": "58",
-              "name": "South Florida Bulls",
+              "id": "3101",
+              "name": "Utah Tech Trailblazers",
               "home": false,
-              "score": 88
+              "score": 0
             }
           ]
         },
         {
-          "id": "401927340",
+          "id": "401911711",
           "league": "NCAAB",
-          "start": "2026-12-31T01:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2027-01-01T01:30Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 8:30 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "179",
-              "name": "St. Bonaventure Bonnies",
+              "id": "88",
+              "name": "Southern Indiana Screaming Eagles",
               "home": true,
-              "score": 78
+              "score": 0
             },
             {
-              "id": "2670",
-              "name": "VCU Rams",
+              "id": "2634",
+              "name": "Tennessee State Tigers",
               "home": false,
-              "score": 64
+              "score": 0
             }
           ]
         },
         {
-          "id": "401925644",
+          "id": "401917389",
           "league": "NCAAB",
-          "start": "2026-12-31T01:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
+          "start": "2027-01-01T02:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 9:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.114Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "2010",
-              "name": "Alabama A&M Bulldogs",
+              "id": "2856",
+              "name": "California Baptist Lancers",
               "home": true,
-              "score": 75
+              "score": 0
             },
             {
-              "id": "2730",
-              "name": "William Carey Crusaders",
+              "id": "2540",
+              "name": "UC Santa Barbara Gauchos",
               "home": false,
-              "score": 78
-            }
-          ]
-        },
-        {
-          "id": "401922245",
-          "league": "NCAAB",
-          "start": "2026-12-31T01:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final/OT",
-          "observedAt": "2026-12-31T03:39:33.190Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "2031",
-              "name": "Little Rock Trojans",
-              "home": true,
-              "score": 90
-            },
-            {
-              "id": "56",
-              "name": "Stetson Hatters",
-              "home": false,
-              "score": 88
-            }
-          ]
-        },
-        {
-          "id": "401920899",
-          "league": "NCAAB",
-          "start": "2026-12-31T01:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "275",
-              "name": "Wisconsin Badgers",
-              "home": true,
-              "score": 69
-            },
-            {
-              "id": "36",
-              "name": "Colorado State Rams",
-              "home": false,
-              "score": 61
-            }
-          ]
-        },
-        {
-          "id": "401920579",
-          "league": "NCAAB",
-          "start": "2026-12-31T01:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "46",
-              "name": "Georgetown Hoyas",
-              "home": true,
-              "score": 85
-            },
-            {
-              "id": "2752",
-              "name": "Xavier Musketeers",
-              "home": false,
-              "score": 83
-            }
-          ]
-        },
-        {
-          "id": "401918099",
-          "league": "NCAAB",
-          "start": "2026-12-31T01:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.190Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "259",
-              "name": "Virginia Tech Hokies",
-              "home": true,
-              "score": 80
-            },
-            {
-              "id": "97",
-              "name": "Louisville Cardinals",
-              "home": false,
-              "score": 84
+              "score": 0
             }
           ]
         }
@@ -1479,135 +1504,207 @@
     },
     {
       "league": "MLB",
-      "day": "2026-12-30",
-      "observedAt": "2026-12-31T03:39:33.128Z",
-      "responseAt": "2026-12-31T03:39:33.000Z",
+      "day": "2026-12-31",
+      "observedAt": "2026-12-31T11:39:37.194Z",
+      "responseAt": "2026-12-31T11:39:37.000Z",
       "events": [],
       "ok": true
     },
     {
       "league": "NHL",
-      "day": "2026-12-30",
-      "observedAt": "2026-12-31T03:39:33.137Z",
-      "responseAt": "2026-12-31T03:39:33.000Z",
+      "day": "2026-12-31",
+      "observedAt": "2026-12-31T11:39:37.117Z",
+      "responseAt": "2026-12-31T11:39:37.000Z",
       "events": [
         {
-          "id": "401893030",
+          "id": "401893035",
           "league": "NHL",
-          "start": "2026-12-30T21:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.137Z",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.117Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "12",
-              "name": "New York Islanders",
+              "id": "14",
+              "name": "Ottawa Senators",
               "home": true,
-              "score": 2
+              "score": 0
+            },
+            {
+              "id": "16",
+              "name": "Pittsburgh Penguins",
+              "home": false,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401893036",
+          "league": "NHL",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.117Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "5",
+              "name": "Detroit Red Wings",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "7",
+              "name": "Carolina Hurricanes",
+              "home": false,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401893037",
+          "league": "NHL",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.117Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "20",
+              "name": "Tampa Bay Lightning",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "10",
+              "name": "Montreal Canadiens",
+              "home": false,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401893038",
+          "league": "NHL",
+          "start": "2026-12-31T19:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 2:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.117Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "29",
+              "name": "Columbus Blue Jackets",
+              "home": true,
+              "score": 0
             },
             {
               "id": "23",
               "name": "Washington Capitals",
               "home": false,
-              "score": 4
+              "score": 0
             }
           ]
         },
         {
-          "id": "401893031",
+          "id": "401893039",
           "league": "NHL",
-          "start": "2026-12-31T00:00Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final/SO",
-          "observedAt": "2026-12-31T03:39:33.137Z",
+          "start": "2026-12-31T20:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 3:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.117Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "26",
-              "name": "Florida Panthers",
+              "id": "37",
+              "name": "Vegas Golden Knights",
               "home": true,
-              "score": 4
+              "score": 0
             },
             {
-              "id": "2",
-              "name": "Buffalo Sabres",
-              "home": false,
-              "score": 3
-            }
-          ]
-        },
-        {
-          "id": "401893032",
-          "league": "NHL",
-          "start": "2026-12-31T00:30Z",
-          "status": "post",
-          "statusName": "STATUS_FINAL",
-          "statusDetail": "Final",
-          "observedAt": "2026-12-31T03:39:33.137Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "1",
-              "name": "Boston Bruins",
-              "home": true,
-              "score": 1
-            },
-            {
-              "id": "6",
-              "name": "Edmonton Oilers",
-              "home": false,
-              "score": 4
-            }
-          ]
-        },
-        {
-          "id": "401893033",
-          "league": "NHL",
-          "start": "2026-12-31T02:30Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "14:54 - 2nd",
-          "observedAt": "2026-12-31T03:39:33.137Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "22",
-              "name": "Vancouver Canucks",
-              "home": true,
-              "score": 2
-            },
-            {
-              "id": "124292",
-              "name": "Seattle Kraken",
+              "id": "19",
+              "name": "St. Louis Blues",
               "home": false,
               "score": 0
             }
           ]
         },
         {
-          "id": "401893034",
+          "id": "401891812",
           "league": "NHL",
-          "start": "2026-12-31T03:00Z",
-          "status": "in",
-          "statusName": "STATUS_IN_PROGRESS",
-          "statusDetail": "3:46 - 1st",
-          "observedAt": "2026-12-31T03:39:33.137Z",
+          "start": "2026-12-31T23:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 6:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.117Z",
           "source": "ESPN",
           "teams": [
             {
-              "id": "8",
-              "name": "Los Angeles Kings",
+              "id": "129764",
+              "name": "Utah Mammoth",
               "home": true,
               "score": 0
             },
             {
-              "id": "21",
-              "name": "Toronto Maple Leafs",
+              "id": "17",
+              "name": "Colorado Avalanche",
               "home": false,
-              "score": 1
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401893040",
+          "league": "NHL",
+          "start": "2027-01-01T01:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 8:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.117Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "3",
+              "name": "Calgary Flames",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "28",
+              "name": "Winnipeg Jets",
+              "home": false,
+              "score": 0
+            }
+          ]
+        },
+        {
+          "id": "401893041",
+          "league": "NHL",
+          "start": "2027-01-01T02:00Z",
+          "status": "pre",
+          "statusName": "STATUS_SCHEDULED",
+          "statusDetail": "12/31 - 9:00 PM EST",
+          "observedAt": "2026-12-31T11:39:37.117Z",
+          "source": "ESPN",
+          "teams": [
+            {
+              "id": "9",
+              "name": "Dallas Stars",
+              "home": true,
+              "score": 0
+            },
+            {
+              "id": "13",
+              "name": "New York Rangers",
+              "home": false,
+              "score": 0
             }
           ]
         }
@@ -1616,186 +1713,17 @@
     },
     {
       "league": "EPL",
-      "day": "2026-12-30",
-      "observedAt": "2026-12-31T03:39:33.153Z",
-      "responseAt": "2026-12-31T03:39:33.000Z",
-      "events": [
-        {
-          "id": "401878730",
-          "league": "EPL",
-          "start": "2026-12-30T19:30Z",
-          "status": "post",
-          "statusName": "STATUS_FULL_TIME",
-          "statusDetail": "FT",
-          "observedAt": "2026-12-31T03:39:33.153Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "388",
-              "name": "Coventry City",
-              "home": true,
-              "score": 1
-            },
-            {
-              "id": "337",
-              "name": "Brentford",
-              "home": false,
-              "score": 3
-            }
-          ]
-        },
-        {
-          "id": "401879193",
-          "league": "EPL",
-          "start": "2026-12-30T19:30Z",
-          "status": "post",
-          "statusName": "STATUS_FULL_TIME",
-          "statusDetail": "FT",
-          "observedAt": "2026-12-31T03:39:33.153Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "384",
-              "name": "Crystal Palace",
-              "home": true,
-              "score": 0
-            },
-            {
-              "id": "349",
-              "name": "AFC Bournemouth",
-              "home": false,
-              "score": 2
-            }
-          ]
-        },
-        {
-          "id": "401879191",
-          "league": "EPL",
-          "start": "2026-12-30T19:30Z",
-          "status": "post",
-          "statusName": "STATUS_FULL_TIME",
-          "statusDetail": "FT",
-          "observedAt": "2026-12-31T03:39:33.153Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "370",
-              "name": "Fulham",
-              "home": true,
-              "score": 1
-            },
-            {
-              "id": "359",
-              "name": "Arsenal",
-              "home": false,
-              "score": 2
-            }
-          ]
-        },
-        {
-          "id": "401879188",
-          "league": "EPL",
-          "start": "2026-12-30T19:30Z",
-          "status": "post",
-          "statusName": "STATUS_FULL_TIME",
-          "statusDetail": "FT",
-          "observedAt": "2026-12-31T03:39:33.153Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "360",
-              "name": "Manchester United",
-              "home": true,
-              "score": 2
-            },
-            {
-              "id": "366",
-              "name": "Sunderland",
-              "home": false,
-              "score": 0
-            }
-          ]
-        },
-        {
-          "id": "401879187",
-          "league": "EPL",
-          "start": "2026-12-30T19:30Z",
-          "status": "post",
-          "statusName": "STATUS_FULL_TIME",
-          "statusDetail": "FT",
-          "observedAt": "2026-12-31T03:39:33.153Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "361",
-              "name": "Newcastle United",
-              "home": true,
-              "score": 2
-            },
-            {
-              "id": "393",
-              "name": "Nottingham Forest",
-              "home": false,
-              "score": 2
-            }
-          ]
-        },
-        {
-          "id": "401879194",
-          "league": "EPL",
-          "start": "2026-12-30T20:15Z",
-          "status": "post",
-          "statusName": "STATUS_FULL_TIME",
-          "statusDetail": "FT",
-          "observedAt": "2026-12-31T03:39:33.153Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "362",
-              "name": "Aston Villa",
-              "home": true,
-              "score": 2
-            },
-            {
-              "id": "364",
-              "name": "Liverpool",
-              "home": false,
-              "score": 5
-            }
-          ]
-        },
-        {
-          "id": "401879189",
-          "league": "EPL",
-          "start": "2026-12-30T20:15Z",
-          "status": "post",
-          "statusName": "STATUS_FULL_TIME",
-          "statusDetail": "FT",
-          "observedAt": "2026-12-31T03:39:33.153Z",
-          "source": "ESPN",
-          "teams": [
-            {
-              "id": "373",
-              "name": "Ipswich Town",
-              "home": true,
-              "score": 0
-            },
-            {
-              "id": "363",
-              "name": "Chelsea",
-              "home": false,
-              "score": 4
-            }
-          ]
-        }
-      ],
+      "day": "2026-12-31",
+      "observedAt": "2026-12-31T11:39:37.295Z",
+      "responseAt": "2026-12-31T11:39:37.000Z",
+      "events": [],
       "ok": true
     },
     {
       "league": "MLS",
-      "day": "2026-12-30",
-      "observedAt": "2026-12-31T03:39:33.157Z",
-      "responseAt": "2026-12-31T03:39:33.000Z",
+      "day": "2026-12-31",
+      "observedAt": "2026-12-31T11:39:37.298Z",
+      "responseAt": "2026-12-31T11:39:37.000Z",
       "events": [],
       "ok": true
     }
