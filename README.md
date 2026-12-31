@@ -40,3 +40,7 @@ The observer checks a host-local lock before requesting a run. A four-minute res
 ### Diagnose gaps without dispatching collection
 
 After fetching main, run `node audit.mjs --schedule` with GitHub CLI read access to Actions. The optional schedule section lists scheduled main-branch collector runs created in the last 24 hours. It excludes manual dispatches. Creation gaps include the partial intervals at both window edges. The publication audit also includes the full interval crossing the left edge, so the maxima can differ. Start delay measures creation to the reported run start. Elapsed time measures creation to the last update for completed runs and can include retries. Missing pages fail the diagnostic. The original publication and freshness checks still determine acceptance, even when every scheduled run succeeds.
+
+### Replay a historical active NBA game
+
+In a full data checkout with Python Playwright, curl and Chromium, run `CHROMIUM=/usr/bin/chromium python replay-snapshots.py` (adjust the executable path if needed). This reads two existing snapshots from Git and downloads the public SportsChat static assets with curl. All provider requests are blocked. Chromium advances the clock from the second quarter to halftime, then replays the older snapshot at the next refresh. The test checks score retention, Eastern date, timestamp and stale labeling at three widths. This historical replay cannot establish a live collection cadence.
