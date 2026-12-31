@@ -1,5 +1,5 @@
 import {leagues} from './leagues.mjs';
-import {easternDay,instant} from './calendar.mjs';
+import {easternDay,instant,validFeedTimes} from './calendar.mjs';
 // HTTP Date is the response origin time, not the time of the last scoring play.
 export function responseTime(headers, now=Date.now()){
   const stamp=Date.parse(headers.get('date'));
@@ -18,7 +18,7 @@ export function due(snapshot,now=Date.now()){
   const day=easternDay(now);
   for(const feed of snapshot.feeds){
     if(!missing.delete(feed?.league)||feed.ok!==true||feed.retained||
-       feed.day!==day||!Array.isArray(feed.events)||feed.events.some(g=>!Number.isFinite(instant(g?.start)))||
+       feed.day!==day||!validFeedTimes(feed,now)||
        !recent(feed.observedAt)||
        (feed.responseAt!=null&&!recent(feed.responseAt)))return true;
   }

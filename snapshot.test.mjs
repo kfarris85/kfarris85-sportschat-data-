@@ -63,3 +63,17 @@ test('a previous feed with an ambiguous start cannot be retained',()=>{
  const result=buildSnapshot([fail,good],['NFL','NBA'],{schemaVersion:1,feeds:[feed]},new Date(100));
  assert.equal(result.feeds[0].ok,false);
 });
+
+test('overnight retention honors the original Eastern date and source clock',()=>{
+ const now=new Date('2026-12-31T05:10Z');
+ const feed={...old.feeds[0],observedAt:'2026-12-31T04:58Z',day:'2026-12-30',
+   events:[{start:'2026-12-31T04:00Z'}]};
+ const retained=()=>buildSnapshot([fail,good],['NFL','NBA'],{schemaVersion:1,feeds:[feed]},now).feeds[0];
+ assert.equal(retained().day,'2026-12-30');
+ assert.equal(retained().retained,true);
+ feed.day='2026-12-31';
+ assert.equal(retained().ok,false);
+ feed.day='2026-12-30';
+ feed.responseAt='2026-12-31T05:05Z';
+ assert.equal(retained().ok,false);
+});
