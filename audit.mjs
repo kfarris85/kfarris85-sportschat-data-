@@ -2,7 +2,7 @@ import {instant} from './calendar.mjs';
 import {readSchedule} from './schedule-audit.mjs';
 import {leagues as expected} from './provider.mjs';
 import {execFileSync} from 'node:child_process';
-import {measure,sourceAge} from './cadence.mjs';
+import {measure,sourceAge,successfulFeed} from './cadence.mjs';
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:10000000});
 const path='snapshots/latest.json';
 const records=git('log','origin/main','--first-parent','-n','160','--format=%H %ct','--',path)
@@ -17,7 +17,7 @@ const publication=measure(records.map(r=>r.published),now);
 const assembly=measure(records.map(r=>r.generated),now);
 const leagues=Object.fromEntries(Object.keys(expected).map(league=>{
   const observations=records.flatMap(r=>{
-    const feed=r.feeds.find(f=>f.league===league&&f.ok&&!f.retained);
+    const feed=successfulFeed(r,league);
     return feed?[instant(feed.observedAt)]:[];
   });
   const {pass,maxSeconds,covered}=measure(observations,now);

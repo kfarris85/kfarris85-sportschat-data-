@@ -44,3 +44,5 @@ After fetching main, run `node audit.mjs --schedule` with GitHub CLI read access
 ### Replay a historical active NBA game
 
 In a full data checkout with Python Playwright, curl and Chromium, run `CHROMIUM=/usr/bin/chromium python replay-snapshots.py` (adjust the executable path if needed). This reads two existing snapshots from Git and downloads the public SportsChat static assets with curl. All provider requests are blocked. Chromium advances the clock from the second quarter to halftime, then replays the older snapshot at the next refresh. The test checks score retention, Eastern date, timestamp and stale labeling at three widths. This historical replay cannot establish a live collection cadence.
+
+For each league the audit counts a single successful, non-retained report matching the Eastern publication date. Missing, duplicate, wrong-day and malformed time records leave the previous observation clock running. A prior-day feed may still be displayed as delayed on its original date. It cannot establish fresh coverage today.

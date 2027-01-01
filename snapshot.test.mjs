@@ -77,3 +77,11 @@ test('overnight retention honors the original Eastern date and source clock',()=
  feed.responseAt='2026-12-31T05:05Z';
  assert.equal(retained().ok,false);
 });
+
+test('ambiguous or unsuccessful previous feeds cannot become retained scores',()=>{
+ const feed=old.feeds[0];
+ for(const feeds of [[{...feed,ok:'false'}],[feed,feed],null]){
+   const next=buildSnapshot([fail,good],['NFL','NBA'],{schemaVersion:1,feeds},new Date(100));
+   assert.equal(next.feeds[0].ok,false);
+ }
+});
