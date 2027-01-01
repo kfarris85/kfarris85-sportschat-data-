@@ -9,7 +9,8 @@ const cooldown=240000;
 const repo='kfarris85/kfarris85-sportschat-data-';
 const gh=(...args)=>execFileSync('gh',args,{encoding:'utf8',timeout:30000,maxBuffer:10000000});
 const get=path=>JSON.parse(gh('api','repos/'+repo+'/'+path));
-const snapshot=JSON.parse(gh('api','-H','Accept: application/vnd.github.raw+json','repos/'+repo+'/contents/snapshots/latest.json?ref=main'));
+const readSnapshot=()=>JSON.parse(gh('api','-H','Accept: application/vnd.github.raw+json','repos/'+repo+'/contents/snapshots/latest.json?ref=main'));
+let snapshot=readSnapshot();
 function dispatchIfIdle(){
   // flock on an inherited descriptor locks the same open file description
   // held by this process, including while gh waits for a response.
@@ -24,6 +25,10 @@ function dispatchIfIdle(){
     if(age>=0&&age<cooldown)return;
     const runs=get('actions/workflows/collect.yml/runs?branch=main&per_page=5').workflow_runs;
     if(runs.some(r=>r.status!=='completed'||Date.now()-Date.parse(r.created_at)<cooldown))return;
+    // Scheduled runs do not share this host lock. Recheck before reserving
+    // so a publication during the initial read or run lookup cancels dispatch.
+    snapshot=readSnapshot();
+    if(!due(snapshot))return;
     // Reserve before sending. A timeout may mean GitHub already accepted it.
     ftruncateSync(fd,0);
     writeSync(fd,String(Date.now()),0);
@@ -36,6 +41,6 @@ function dispatchIfIdle(){
 }
 if(due(snapshot)){
   dispatchIfIdle();
-  if(process.argv.includes("--supervised"))process.exitCode=75;
+  if(process.argv.includes("--supervised")&&due(snapshot))process.exitCode=75;
 }
 console.log('Last publication',snapshot.generatedAt);
