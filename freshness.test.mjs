@@ -73,7 +73,7 @@ test('renew when the slate label hides a previous Eastern day or impossible resp
   const now=Date.parse(midnight)+600000;
   const snapshot=complete(new Date(now).toISOString());
   const feed=snapshot.feeds[0];
-  feed.events=[{start:midnight}];
+  feed.events=[{start:midnight,league:feed.league,id:'1',teams:[{id:'a',name:'A',home:true,score:0},{id:'b',name:'B',home:false,score:null}]}];
   assert.equal(due(snapshot,now),false);
   feed.events.push({start:new Date(Date.parse(midnight)-1).toISOString()});
   assert.equal(due(snapshot,now),true);

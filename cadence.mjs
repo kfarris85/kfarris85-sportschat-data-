@@ -1,4 +1,5 @@
-import {instant,easternDay,validFeedTimes} from './calendar.mjs';
+import {usableFeed} from './feed.mjs';
+import {instant,easternDay} from './calendar.mjs';
 const limit=30*60000;
 
 // Only count time inside the audit window while this version was published.
@@ -34,7 +35,7 @@ export function successfulFeed(record,league){
   const matches=record.feeds.filter(f=>f?.league===league);
   const feed=matches[0];
   if(matches.length!==1||feed.ok!==true||feed.retained)return null;
-  if(feed.day!==easternDay(record.published)||!validFeedTimes(feed,record.published))return null;
+  if(feed.day!==easternDay(record.published)||!usableFeed(feed,record.published))return null;
   return feed;
 }
 

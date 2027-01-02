@@ -67,7 +67,7 @@ test('a previous feed with an ambiguous start cannot be retained',()=>{
 test('overnight retention honors the original Eastern date and source clock',()=>{
  const now=new Date('2026-12-31T05:10Z');
  const feed={...old.feeds[0],observedAt:'2026-12-31T04:58Z',day:'2026-12-30',
-   events:[{start:'2026-12-31T04:00Z'}]};
+   events:[{start:'2026-12-31T04:00Z',league:'NFL',id:'1',teams:[{id:'a',name:'A',home:true,score:0},{id:'b',name:'B',home:false,score:null}]}]};
  const retained=()=>buildSnapshot([fail,good],['NFL','NBA'],{schemaVersion:1,feeds:[feed]},now).feeds[0];
  assert.equal(retained().day,'2026-12-30');
  assert.equal(retained().retained,true);
