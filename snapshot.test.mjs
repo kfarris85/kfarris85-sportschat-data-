@@ -50,3 +50,38 @@ test('missing HTTP date uses retrieval time without inventing provenance',()=>{
  assert.equal(buildSnapshot([incoming(1200)],['NFL'],baseline,new Date(2400000)).feeds[0].ok,true);
  assert.throws(()=>buildSnapshot([incoming(1199)],['NFL'],baseline,new Date(2400000)));
 });
+
+test('a retained observation must have a valid calendar date and explicit zone',()=>{
+ const now=new Date('2026-03-02T16:00Z');
+ const feed={...old.feeds[0],observedAt:'2026-02-30T15:00Z'};
+ const result=buildSnapshot([fail,good],['NFL','NBA'],{schemaVersion:1,feeds:[feed]},now);
+ assert.equal(result.feeds[0].ok,false);
+});
+
+test('a previous feed with an ambiguous start cannot be retained',()=>{
+ const feed={...old.feeds[0],events:[{start:'1970-01-01T00:00'}]};
+ const result=buildSnapshot([fail,good],['NFL','NBA'],{schemaVersion:1,feeds:[feed]},new Date(100));
+ assert.equal(result.feeds[0].ok,false);
+});
+
+test('overnight retention honors the original Eastern date and source clock',()=>{
+ const now=new Date('2026-12-31T05:10Z');
+ const feed={...old.feeds[0],observedAt:'2026-12-31T04:58Z',day:'2026-12-30',
+   events:[{start:'2026-12-31T04:00Z',league:'NFL',id:'1',teams:[{id:'a',name:'A',home:true,score:0},{id:'b',name:'B',home:false,score:null}]}]};
+ const retained=()=>buildSnapshot([fail,good],['NFL','NBA'],{schemaVersion:1,feeds:[feed]},now).feeds[0];
+ assert.equal(retained().day,'2026-12-30');
+ assert.equal(retained().retained,true);
+ feed.day='2026-12-31';
+ assert.equal(retained().ok,false);
+ feed.day='2026-12-30';
+ feed.responseAt='2026-12-31T05:05Z';
+ assert.equal(retained().ok,false);
+});
+
+test('ambiguous or unsuccessful previous feeds cannot become retained scores',()=>{
+ const feed=old.feeds[0];
+ for(const feeds of [[{...feed,ok:'false'}],[feed,feed],null]){
+   const next=buildSnapshot([fail,good],['NFL','NBA'],{schemaVersion:1,feeds},new Date(100));
+   assert.equal(next.feeds[0].ok,false);
+ }
+});

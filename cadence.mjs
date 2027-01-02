@@ -1,3 +1,5 @@
+import {usableFeed} from './feed.mjs';
+import {instant,easternDay} from './calendar.mjs';
 const limit=30*60000;
 
 // Only count time inside the audit window while this version was published.
@@ -26,18 +28,27 @@ export function measure(times,now=Date.now(),hours=24){
     maxSeconds:gaps.length?Math.max(...gaps.map(g=>g.seconds)):null,breaches};
 }
 
+// Count only one usable current-day report per league. Skipping a bad
+// publication leaves the previous observation's clock running.
+export function successfulFeed(record,league){
+  if(!Array.isArray(record.feeds))return null;
+  const matches=record.feeds.filter(f=>f?.league===league);
+  const feed=matches[0];
+  if(matches.length!==1||feed.ok!==true||feed.retained)return null;
+  if(feed.day!==easternDay(record.published)||!usableFeed(feed,record.published))return null;
+  return feed;
+}
+
 // Age immediately before each replacement, including the still-open interval.
 // Missing HTTP Date can only establish retrieval age, so report that separately.
 export function sourceAge(records,league,now=Date.now()){
   const start=now-86400000;
   let end=now,maxSeconds=null,retrievalOnly=0,overdue=0,currentAgeSeconds=null;
   for(const record of records){
-    const feed=record.feeds.find(f=>f.league===league&&f.ok&&!f.retained);
+    const feed=successfulFeed(record,league);
     if(!feed)continue;
-    const observed=Date.parse(feed.observedAt);
-    const response=Date.parse(feed.responseAt??feed.observedAt);
-    if(!Number.isFinite(observed)||!Number.isFinite(response)||response>observed+60000)
-      throw Error('Invalid source time for '+league);
+    const observed=instant(feed.observedAt);
+    const response=instant(feed.responseAt??feed.observedAt);
     if(feed.responseAt==null)retrievalOnly++;
     if(!Number.isFinite(record.published)||record.published>end)throw Error('Invalid publication order');
     const source=Math.min(observed,response);

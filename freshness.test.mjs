@@ -54,3 +54,32 @@ test('freshness requires one dated result per configured league, even on quiet d
  assert.equal(due({...s,generatedAt:[epoch]},0),true);
  assert.equal(due({...s,feeds:s.feeds.slice().reverse()},0),false);
 });
+
+test('ambiguous timestamps cannot suppress renewal',()=>{
+ const now=Date.parse('2026-03-02T15:00Z');
+ const malformed=complete(new Date(now).toISOString());
+ malformed.feeds[0].events=[{start:"2026-03-02T15:00"}];
+ assert.equal(due(malformed,now),true);
+ for(const field of ['generatedAt','observedAt','responseAt']){
+  const s=complete(new Date(now).toISOString());
+  assert.equal(due(s,now),false);
+  (field==='generatedAt'?s:s.feeds[0])[field]='2026-02-30T15:00Z';
+  assert.equal(due(s,now),true);
+ }
+});
+
+test('renew when the slate label hides a previous Eastern day or impossible response time',()=>{
+ for(const midnight of ['2026-12-31T05:00:00Z','2026-07-01T04:00:00Z']){
+  const now=Date.parse(midnight)+600000;
+  const snapshot=complete(new Date(now).toISOString());
+  const feed=snapshot.feeds[0];
+  feed.events=[{start:midnight,league:feed.league,id:'1',teams:[{id:'a',name:'A',home:true,score:0},{id:'b',name:'B',home:false,score:null}]}];
+  assert.equal(due(snapshot,now),false);
+  feed.events.push({start:new Date(Date.parse(midnight)-1).toISOString()});
+  assert.equal(due(snapshot,now),true);
+  feed.events.pop();
+  feed.observedAt=midnight;
+  feed.responseAt=new Date(now).toISOString();
+  assert.equal(due(snapshot,now),true);
+ }
+});

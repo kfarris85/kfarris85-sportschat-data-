@@ -12,8 +12,19 @@ echo "$(date -u +%FT%TZ) Waiting for collection observer lock"
 flock 9
 while true; do
   echo "$(date -u +%FT%TZ) Checking snapshot"
-  if ! timeout 120 node watchdog.mjs; then
-    echo 'Observation failed, retrying next cycle' >&2
-  fi
-  sleep 300
+  started=$SECONDS
+  result=0
+  timeout --kill-after=5 120 node watchdog.mjs --supervised || result=$?
+  delay=60
+  case "$result" in
+    0)
+      delay=$((300 - (SECONDS - started)))
+      if ((delay < 60)); then delay=60; fi
+      ;;
+    75) ;; # Waiting for publication
+    *) echo 'Observation failed, retrying in 60 seconds' >&2 ;;
+  esac
+  # A surviving timer must not hold either lock after a supervisor crash.
+  # The active check above deliberately inherits both to prevent overlap.
+  sleep "$delay" 8>&- 9>&-
 done

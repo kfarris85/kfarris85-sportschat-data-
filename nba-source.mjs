@@ -1,5 +1,5 @@
 // Isolated NBA Games adapter. Never pass these IDs to ESPN's summary endpoint.
-import {easternDay} from './calendar.mjs';
+import {easternDay,instant} from './calendar.mjs';
 import {responseTime} from './freshness.mjs';
 
 const states=new Map([['scheduled','pre'],['in_progress','in'],['final','post']]);
@@ -33,7 +33,7 @@ export async function readNbaGames(day,{key,fetcher=fetch}={}){
     seen.add(row.id);
     const start=row.datetime;
     if(typeof start!=='string'||!/(Z|[+-]\d\d:\d\d)$/.test(start)||
-      !Number.isFinite(Date.parse(start))||easternDay(new Date(start))!==day)
+      !Number.isFinite(instant(start))||easternDay(new Date(start))!==day)
       throw Error('NBA game outside requested Eastern day');
     const phase=row.postponed===true?'postponed':row.status_state;
     const status=states.get(phase)??'unknown';
