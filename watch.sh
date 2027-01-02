@@ -14,7 +14,7 @@ while true; do
   echo "$(date -u +%FT%TZ) Checking snapshot"
   started=$SECONDS
   result=0
-  timeout 120 node watchdog.mjs --supervised || result=$?
+  timeout --kill-after=5 120 node watchdog.mjs --supervised || result=$?
   delay=60
   case "$result" in
     0)

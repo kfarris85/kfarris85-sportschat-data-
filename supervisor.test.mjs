@@ -107,3 +107,23 @@ for(const active of [false,true])test(active?
  process.kill(pid,0); // Child is still alive during the lock probes.
  assert.deepEqual(locks.map(check),active?[1,1]:[0,0]);
 });
+
+test('a check ignoring TERM cannot pin both locks past the kill deadline',
+ {skip:process.platform!=='linux'},t=>{
+ const dir=mkdtempSync(join(tmpdir(),'sc-deadline-'));
+ t.after(()=>rmSync(dir,{recursive:true,force:true}));
+ // Compress only the two deadlines. Use real GNU timeout and a stubborn child.
+ const script=readFileSync('watch.sh','utf8')
+   .replace('120 node','0.3 node').replace('--kill-after=5','--kill-after=0.2');
+ writeFileSync(join(dir,'watch.sh'),script);
+ writeFileSync(join(dir,'node'),"#!/bin/sh\ntrap '' TERM\necho ready\n/bin/sleep 2\necho escaped\n",{mode:0o700});
+ writeFileSync(join(dir,'sleep'),'#!/bin/sh\necho "retry $1"\nexit 42\n',{mode:0o700});
+ const run=spawnSync('bash',['watch.sh'],{cwd:dir,timeout:4500,encoding:'utf8',
+   env:{PATH:dir+':/usr/bin:/bin',TMPDIR:dir}});
+ assert.equal(run.status,42,run.stderr);
+ assert.match(run.stdout,/ready/);
+ assert.doesNotMatch(run.stdout,/escaped/);
+ assert.match(run.stdout,/retry 60/);
+ for(const lock of ['sc-watch-supervisor.lock','sc-watch25.lock'])
+   assert.equal(spawnSync('flock',['-n',join(dir,lock),'true']).status,0);
+});
